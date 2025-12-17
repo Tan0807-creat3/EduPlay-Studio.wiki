@@ -1,0 +1,105 @@
+= Performance
+:toc:
+:toclevels: 2
+:icons: font
+:sectanchors:
+:sectnums:
+:experimental:
+
+EduPlay-Studio is designed with *performance and stability* in mind, ensuring smooth experiences for both teachers during editing and students during gameplay — even on low-spec devices.
+
+---
+
+== Fast & Responsive
+
+EduPlay-Studio focuses on *real-time responsiveness*:
+
+* Instant UI feedback when editing questions
+* Smooth drag-and-drop interactions
+* Live preview without long loading times
+* Minimal UI blocking during heavy operations
+
+The editor remains responsive even when working with large question sets.
+
+---
+
+== Optimized for Low-End Devices
+
+EduPlay-Studio is suitable for:
+
+* School computers with limited hardware
+* Older laptops used in classrooms
+* Entry-level student devices
+
+Key optimizations include:
+
+* Lightweight UI components
+* Reduced memory footprint
+* Efficient asset loading
+* Smart reuse of game resources
+
+---
+
+== Stable Gameplay Experience
+
+During gameplay, EduPlay-Studio ensures:
+
+* Consistent frame rate
+* No unnecessary background processes
+* Predictable input handling
+* Stable timing for questions and animations
+
+This is especially important for classroom environments where interruptions can affect learning outcomes.
+
+---
+
+== Efficient Export Output
+
+Exported games are optimized for performance:
+
+* **HTML5 exports**
+  - Fast loading in modern browsers
+  - Optimized asset bundling
+  - Optional single-file mode to reduce file handling issues
+
+* **Python / PyGame exports**
+  - Clean, minimal runtime code
+  - Clear separation between logic and data
+  - Compatible with packaging tools like PyInstaller
+
+---
+
+== Scales with Project Size
+
+EduPlay-Studio handles growth gracefully:
+
+* Small quizzes load instantly
+* Medium projects remain smooth
+* Large projects are managed without UI degradation
+
+Performance remains predictable as content increases.
+
+---
+
+== Designed for the Classroom
+
+Performance is not just about speed — it’s about *reliability*:
+
+* No unexpected freezes during lessons
+* Stable behavior across repeated runs
+* Reduced risk of crashes during live teaching sessions
+
+EduPlay-Studio prioritizes *teaching continuity*.
+
+---
+
+== Summary
+
+EduPlay-Studio delivers:
+
+* Fast editing experience
+* Smooth gameplay
+* Low hardware requirements
+* Reliable performance in real classroom conditions
+
+All so educators can focus on *teaching*, not troubleshooting.
