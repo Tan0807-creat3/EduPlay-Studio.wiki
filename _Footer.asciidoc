@@ -1,0 +1,35 @@
+ifdef::env-github[]
+
+'''
+
+[.footer]
+****
+[cols="2,1,1",frame=none,grid=none]
+|===
+a|
+*EduPlay Studio* +
+_Interactive learning through play_ 🎮📚
+
+Transform quizzes into engaging educational games.  
+Built for teachers. Loved by students.
+
+a|
+*Resources*
+- link:https://github.com/Tan0807-creat3/EduPlay-Studio[Source Code]
+- link:https://github.com/Tan0807-creat3/EduPlay-Studio/wiki[Wiki]
+- link:https://github.com/Tan0807-creat3/EduPlay-Studio/issues[Report an Issue]
+
+a|
+*Community*
+- Open-source project
+- MIT Licensed
+- Contributions welcome
+
+|===
+'''
+
+[small]
+© 2025 *EduPlay Studio - Nguyen Thanh Tan* · Made with ❤️ for education  
+_Free to use · Free to learn · Free to grow_
+
+****
