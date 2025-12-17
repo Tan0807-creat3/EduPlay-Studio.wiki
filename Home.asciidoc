@@ -1,0 +1,44 @@
+= EduPlay Studio
+:toc: macro
+:toclevels: 2
+:icons: font
+:sectanchors:
+:imagesdir: images
+
+
+[quote, EduPlay Studio]
+____
+Turn lessons into games.  
+Turn questions into experiences.
+____
+
+EduPlay Studio is a *free educational game creator* that helps teachers and students build interactive learning games — *without programming*.
+
+From simple quizzes to playful fishing games and “Who Wants to Be a Millionaire”-style challenges, EduPlay Studio makes learning *visual, joyful, and memorable*.
+
+toc::[]
+
+== What is EduPlay Studio?
+
+EduPlay Studio allows educators to:
+
+* Create learning games in minutes
+* Engage students through play
+* Export games to web or offline formats
+* Focus on teaching — not coding
+
+It is designed for *real classrooms*, *real teachers*, and *real learners*.
+
+== Who is it for?
+
+* 👩‍🏫 Teachers — create engaging lessons easily
+* 👨‍🎓 Students — learn through interaction and fun
+* 🏫 Schools — modernize digital learning
+* 🎮 Educational creators — prototype learning games fast
+
+== Start your journey
+
+* 👉 Learn *why* EduPlay Studio exists
+* 👉 Explore game templates
+* 👉 See how AI helps teachers
+* 👉 Create your first game in minutes
