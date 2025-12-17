@@ -1,0 +1,110 @@
+= EduPlay Studio
+:toc:
+:toclevels: 2
+:icons: font
+:sectnums:
+
+== Overview
+
+*EduPlay Studio* is an open-source educational game creation platform designed for teachers, students, and independent developers.
+
+The project focuses on one core philosophy:
+
+[quote]
+____
+Learning becomes more powerful when play is not a distraction, but the path.
+____
+
+EduPlay Studio allows educators to design interactive learning games *without deep programming knowledge*, while still giving developers full control when needed.
+
+---
+
+== Vision
+
+Education should not be static.
+
+EduPlay Studio aims to:
+- Transform lessons into interactive experiences
+- Reduce the technical barrier for teachers
+- Encourage creativity, experimentation, and joyful learning
+- Blend *game design thinking* with *educational theory*
+
+This project is built with a long-term vision:  
+to become a **lightweight, flexible, and open educational game ecosystem**.
+
+---
+
+== Key Features
+
+* Modular game editor
+* Teacher-created question banks
+* Multiple game templates
+* Interactive UI with animations and sound
+* Offline-friendly desktop application
+* Fully free & open-source (MIT License)
+
+---
+
+== Target Users
+
+* Teachers who want engaging lessons
+* Students who learn better through interaction
+* Indie developers interested in educational games
+* Schools experimenting with digital transformation
+
+---
+
+== Inspiration & References
+
+EduPlay Studio is inspired by both academic research and real-world products:
+
+- Scratch (block-based logic thinking)
+- Construct / GDevelop (visual game engines)
+- Kahoot, Quizizz, Wordwall (educational gamification)
+- Game Design Document (GDD)
+- Bloom’s Taxonomy
+- Material Design (Google)
+- Apple Human Interface Guidelines
+
+These references are used for *learning and inspiration only*, not direct copying.
+
+---
+
+== Open Source & Freedom
+
+EduPlay Studio is:
+- Free to use
+- Free to modify
+- Free to distribute
+
+Licensed under the *MIT License*, the project encourages community contribution and educational reuse.
+
+---
+
+== Project Status
+
+The project is under active development.  
+Features are continuously refined based on feedback, experiments, and real classroom use.
+
+Contributions, ideas, and discussions are always welcome.
+
+---
+
+== Author
+
+EduPlay Studio is developed and maintained by an independent student developer with a strong interest in:
+
+- Educational technology
+- Game-based learning
+- Open-source software
+- Creative coding
+
+This project represents learning not only for users, but also for the creator.
+
+---
+
+== Repository
+
+Source code and documentation:
+
+https://github.com/Tan0807-creat3/EduPlay-Studio
