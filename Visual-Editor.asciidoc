@@ -1,132 +1,119 @@
 = Visual Editor
 :toc:
-:toclevels: 3
-:icons: font
+:toclevels: 2
 :sectanchors:
 :sectnums:
+:icons: font
 :experimental:
-:imagesdir: images
 
-image::visual-editor-hero.png[Visual Editor,align=center,width=720]
+The *Visual Editor* is the heart of **EduPlay Studio**.  
+It allows teachers and educators to design interactive learning games visually — without writing a single line of code.
 
-The *Visual Editor* is the heart of **EduPlay-Studio**.  
-It allows educators to design complete learning games visually — *no programming, no scripts, no headaches*.
+Instead of dealing with complex logic or scripts, you focus entirely on *questions, ideas, and learning experiences*.
 
-[quote, EduPlay-Studio Vision]
-____
-"Teaching ideas should flow freely — the editor should never get in the way."
-____
+---
 
-== What is the Visual Editor?
+== What Is the Visual Editor?
 
-The Visual Editor is a *drag-and-drop workspace* where you:
+The Visual Editor is a *drag-and-configure* workspace where you can:
 
-- Create and edit questions
+- Create and manage questions
 - Configure game behavior
-- Adjust visuals, timing, and scoring
-- Preview the game instantly
+- Preview changes instantly
+- Customize gameplay for different student levels
 
-Everything happens in one screen — clear, fast, and intuitive.
+Everything happens in one unified screen — clear, responsive, and beginner-friendly.
 
-image::visual-editor-overview.png[Editor Overview,align=center,width=720]
+---
 
-== Editor Layout
+== Three-Zone Layout
 
-The Visual Editor is divided into **three coordinated panels**.
+The editor is divided into three main zones to keep your workflow organized and intuitive.
 
-=== Left Panel — Question List & Global Settings
+=== Left Panel – Project & Question List
 
-image::editor-left-panel.png[Left Panel,align=right,width=300]
-
-- List of all questions in the project
-- Reorder questions via drag & drop
-- Add / remove questions instantly
-- Global game settings:
-  * Time limits
-  * Shuffle questions
-  * Sound & music
-  * Game-specific options (Fishing, Millionaire, etc.)
-
-TIP: A clean question list helps teachers maintain lesson flow.
-
-=== Center Panel — Question Content & Game Configuration
-
-image::editor-center-panel.png[Center Panel,align=center,width=640]
-
-This is where creation happens.
+The left panel acts as your project navigator.
 
 You can:
 
-- Edit question text
-- Add answers and mark the correct one
-- Write explanations for learning reinforcement
-- Switch between:
-  * Question editor
-  * Game configuration tabs
+- View all questions in the project
+- Reorder questions freely
+- Add or remove questions with one click
+- Access global game settings
 
-Changes appear immediately in preview mode.
+This panel helps you stay focused on structure and flow.
 
-=== Right Panel — Advanced Properties & Preview
+---
 
-image::editor-right-panel.png[Right Panel,align=right,width=300]
+=== Center Panel – Question Content & Game Settings
 
-- Per-question options:
-  * Images
-  * Sounds
-  * Difficulty tags
-- Structural preview of the question
-- Visual confirmation before exporting
+This is where most of the work happens.
 
-TIP: Use this panel to fine-tune details without cluttering the main editor.
+Depending on the selected tab, you can:
+
+- Edit question text and answer options
+- Mark correct answers
+- Add explanations for learning reinforcement
+- Switch to *Game Settings* to configure:
+  - Time limits
+  - Scoring rules
+  - Game mode (Quiz, Fishing Game, Millionaire, etc.)
+
+Changes are reflected immediately, making experimentation easy and safe.
+
+---
+
+=== Right Panel – Advanced Properties
+
+The right panel provides fine-grained control.
+
+Here you can:
+
+- Attach images or audio to questions
+- Adjust question-specific behavior
+- Inspect question structure and metadata
+
+This panel is optional for beginners, but powerful for advanced users.
+
+---
 
 == Real-Time Preview
 
-image::editor-preview.png[Live Preview,align=center,width=720]
+One of the strongest features of the Visual Editor is *instant feedback*.
 
-The Visual Editor supports *real-time preview*:
+- Changes appear immediately in preview mode
+- No need to export or restart the game
+- Easy to test difficulty and pacing
 
-- No need to export to test
-- See animations, timing, and transitions
-- Catch mistakes early
+This encourages experimentation and creative teaching.
 
-This makes lesson design faster and more confident.
+---
 
-== Designed for Teachers & Students
+== Designed for Educators
 
-The editor follows key design principles:
+The Visual Editor was designed with educators in mind:
 
-- Minimal learning curve
-- Clear typography
-- Large clickable elements
-- Friendly colors for classroom use
+- No programming knowledge required
+- Clear terminology instead of technical jargon
+- Logical workflow aligned with teaching habits
 
-Inspired by:
+Whether you are preparing a quick quiz or a full interactive lesson, the editor adapts to your pace.
 
-- Scratch (block-based logic)
-- Construct / GDevelop (visual workflows)
-- Modern educational platforms
+---
 
 == Why It Matters
 
-Without the Visual Editor, creating educational games would require:
+Traditional educational tools often turn content creation into a technical burden.  
+The Visual Editor removes that barrier.
 
-- Coding knowledge
-- External tools
-- Long trial-and-error cycles
+It lets you focus on *what you teach*, not *how the software works*.
 
-With EduPlay-Studio’s Visual Editor:
+---
 
-- Teachers focus on *content*, not technology
-- Students get *engaging learning experiences*
-- Ideas become playable games in minutes
+== Next Steps
 
-== Related Pages
+- Learn about available game templates in *Supported Games*
+- Explore project creation in *Game Builder*
+- Discover publishing options in *Export & Sharing*
 
-- link:Game_Builder.adoc[Game Builder]
-- link:Supported_Games.adoc[Supported Games]
-- link:Export_and_Publish.adoc[Export & Publish]
-
-== Ready to Create?
-
-Open EduPlay-Studio → click *New Project* →  
-and let the Visual Editor turn your lessons into games 🎮✨
+The Visual Editor is your canvas — and learning is your art.
