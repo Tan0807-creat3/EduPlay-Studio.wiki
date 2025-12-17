@@ -1,0 +1,42 @@
+= Why EduPlay Studio?
+:icons: font
+:imagesdir: images
+
+== The problem
+
+Traditional learning often relies on:
+
+* Passive listening
+* Static worksheets
+* Repetitive testing
+
+Students lose motivation.  
+Teachers spend too much time preparing materials.
+
+== Our belief
+
+[quote]
+____
+Learning happens best when students *play, explore, and experiment*.
+____
+
+EduPlay Studio is built on the idea that:
+
+* Games are powerful learning tools
+* Interaction increases understanding
+* Fun does not reduce seriousness — it *enhances it*
+
+== Inspired by research
+
+EduPlay Studio draws inspiration from:
+
+* James Paul Gee — learning through games
+* Bloom’s Taxonomy — learning depth
+* Karl Kapp — gamification in education
+* Don Norman — human-centered design
+
+== Our mission
+
+*Simplify complex learning processes*  
+*Empower teachers with creative tools*  
+*Make classrooms more alive*
