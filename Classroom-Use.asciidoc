@@ -1,0 +1,184 @@
+= Classroom Use
+EduPlay Studio
+:toc:
+:toclevels: 3
+:sectnums:
+:sectanchors:
+:icons: font
+:experimental:
+
+EduPlay Studio is designed to integrate smoothly into real classrooms, helping teachers transform traditional lessons into interactive learning experiences without increasing preparation time.
+
+This page focuses on *how EduPlay Studio can be used effectively in classroom teaching*.
+
+---
+
+== Why Use EduPlay Studio in the Classroom?
+
+Teaching today is no longer limited to textbooks and chalkboards. Students learn better when they are engaged, curious, and emotionally involved.
+
+EduPlay Studio helps teachers:
+
+* Turn assessments into learning activities
+* Increase student participation
+* Reduce classroom boredom
+* Encourage active thinking instead of passive memorization
+
+All without requiring programming knowledge.
+
+---
+
+== Suitable Classroom Scenarios
+
+EduPlay Studio can be used in many teaching situations:
+
+* Daily lesson review
+* Warm-up activities at the beginning of class
+* Knowledge checks during lessons
+* Revision sessions before tests
+* End-of-lesson consolidation
+* Club activities or project-based learning
+
+It works well for both short activities (5–10 minutes) and full lesson sessions.
+
+---
+
+== Individual Learning Mode
+
+In individual mode, each student plays the game independently.
+
+Typical use cases:
+
+* Computer lab sessions
+* Homework assignments
+* Self-study activities
+* Remedial learning
+
+Benefits:
+
+* Students learn at their own pace
+* Immediate feedback after each question
+* Reduced pressure compared to traditional tests
+
+Teachers can encourage students to replay games to reinforce understanding.
+
+---
+
+== Group Learning Mode
+
+EduPlay Studio is also effective for group-based learning.
+
+Examples:
+
+* Whole-class quiz using a projector
+* Small group competitions
+* Team-based discussions before answering
+
+Benefits:
+
+* Encourages collaboration
+* Improves classroom atmosphere
+* Makes learning more dynamic and fun
+
+Teachers can pause the game at any time to discuss answers with the class.
+
+---
+
+== Assessment Without Pressure
+
+Unlike traditional exams, EduPlay Studio creates a low-stress environment.
+
+Key characteristics:
+
+* No grading pressure unless the teacher decides
+* Friendly visuals and game mechanics
+* Immediate explanation for correct answers
+
+This approach helps students focus on *understanding*, not just *scores*.
+
+---
+
+== Age-Friendly Design
+
+EduPlay Studio can be adapted for different age groups:
+
+For younger students:
+
+* Fewer questions per session
+* Larger interface elements
+* Slower game speed
+* More visual feedback
+
+For older students:
+
+* More complex questions
+* Higher difficulty levels
+* Faster gameplay
+* Competitive elements
+
+Teachers remain fully in control of these settings.
+
+---
+
+== Classroom Management Tips
+
+To use EduPlay Studio effectively:
+
+* Clearly explain the game rules before starting
+* Set time limits appropriate for the lesson
+* Encourage discussion after each question
+* Use explanations to reinforce key concepts
+* Avoid overusing games in a single lesson
+
+EduPlay Studio works best as a *teaching tool*, not a distraction.
+
+---
+
+== Offline-Friendly Teaching
+
+EduPlay Studio supports offline use.
+
+This is especially useful for:
+
+* Classrooms without stable internet
+* Rural or remote schools
+* Computer rooms with limited connectivity
+
+Teachers can prepare lessons in advance and run them without internet access.
+
+---
+
+== Teacher Control and Flexibility
+
+Teachers decide:
+
+* Which questions appear
+* How many questions per session
+* Time limits and scoring
+* Game type and difficulty
+
+EduPlay Studio adapts to the teacher — not the other way around.
+
+---
+
+== Download and Installation
+
+Download link:
+
+*To be added by the project owner.*
+
+Installation instructions will be provided together with the installer package.
+
+---
+
+== Summary
+
+EduPlay Studio is not just a game tool — it is a classroom companion.
+
+It helps teachers:
+
+* Teach more effectively
+* Engage students more deeply
+* Make learning enjoyable and meaningful
+
+Used wisely, EduPlay Studio can transform ordinary lessons into memorable learning experiences.
