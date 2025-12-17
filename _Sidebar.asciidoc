@@ -1,0 +1,55 @@
+= EduPlay Studio
+*Learn by Playing • Create by Teaching*
+
+---
+
+== 🚀 Overview
+* link:Home[🏠 Home]
+* link:Getting-Started[📘 Getting Started]
+* link:About[ℹ️ About EduPlay Studio]
+
+---
+
+== 🎮 Features
+* link:Game-Builder[🧩 Game Builder]
+* link:Supported-Games[🎲 Supported Game Types]
+* link:Visual-Editor[🖌️ Visual Editor]
+* link:Performance[⚡ Performance & Optimization]
+
+---
+
+== 🧠 For Educators
+* link:Teacher-Guide[👩‍🏫 Teacher Guide]
+* link:Create-Questions[✍️ Create Custom Questions]
+* link:Classroom-Use[🏫 Classroom Use Cases]
+
+---
+
+== 🛠️ Development
+* link:Architecture[🏗️ Architecture]
+* link:Tech-Stack[🧰 Tech Stack]
+* link:Build-and-Release[📦 Build & Release]
+* link:Roadmap[🛤️ Roadmap]
+
+---
+
+== 📚 Documentation
+* link:Wiki-Index[📖 Wiki Index]
+* link:FAQ[❓ FAQ]
+* link:Troubleshooting[🧯 Troubleshooting]
+
+---
+
+== 📜 Legal
+* link:License[📄 License (MIT)]
+* link:Credits[❤️ Credits & Acknowledgements]
+
+---
+
+== 🌐 Community
+* https://github.com/Tan0807-creat3/EduPlay-Studio[⭐ GitHub Repository]
+* link:Contact[📬 Contact & Support]
+
+---
+
+[small]#© EduPlay Studio • Open • Free • For Education#
