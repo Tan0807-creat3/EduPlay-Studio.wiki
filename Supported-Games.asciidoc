@@ -1,0 +1,131 @@
+= Game Builder
+:toc:
+:toclevels: 2
+
+== Overview
+
+*EduPlay Studio – Game Builder* is the heart of the platform.
+
+It allows teachers, students, and creators to *build educational games visually*, without writing code, while still keeping the logic clear, structured, and scalable.
+
+Think of it as a bridge between:
+* learning content
+* game mechanics
+* and creativity
+
+All combined into one simple editor.
+
+== Core Concept
+
+The Game Builder is designed around three principles:
+
+* *Simplicity* – Easy to use, even for beginners
+* *Flexibility* – Supports multiple game types
+* *Educational Focus* – Games are built for learning, not distraction
+
+Each game follows a clear flow:
+
+[source]
+----
+Question / Task
+→ Player Interaction
+→ Feedback (Correct / Incorrect)
+→ Score / Progress
+----
+
+This structure ensures that *learning always comes first*.
+
+== Supported Games
+
+The current version of EduPlay Studio supports the following game types:
+
+=== Quiz Game
+
+Classic question–answer gameplay.
+
+Features:
+* Multiple choice questions
+* Instant feedback
+* Score tracking
+* Time limit (optional)
+
+Use cases:
+* Knowledge checks
+* Exam practice
+* Warm-up activities
+
+=== Who Wants to Be a Millionaire–Style Game
+
+Inspired by the famous quiz show format.
+
+Features:
+* Increasing difficulty levels
+* Lifelines (50:50, Hint, Skip – configurable)
+* Dramatic progression
+* High engagement
+
+Use cases:
+* Revision sessions
+* Classroom competitions
+* Motivational learning
+
+=== Platformer Quiz Game
+
+A combination of action and learning.
+
+Features:
+* Player movement and obstacles
+* Questions integrated into gameplay
+* Learning through exploration
+
+Use cases:
+* Younger learners
+* Gamified lessons
+* Interactive storytelling
+
+=== Custom Question-Based Games
+
+Teachers can create their *own question sets* and reuse them across different game types.
+
+Features:
+* Reusable question banks
+* Randomized questions
+* Difficulty control
+
+== Game Creation Workflow
+
+Creating a game follows a simple process:
+
+. Choose a game type
+. Create or import questions
+. Configure game settings
+. Preview and test
+. Export and share
+
+No programming skills are required.
+
+== Educational Value
+
+The Game Builder is designed to support:
+
+* Active learning
+* Immediate feedback
+* Motivation through play
+* Bloom’s Taxonomy (remember → understand → apply)
+
+Games are not just fun — they are *instructional tools*.
+
+== Future Plans
+
+Planned improvements include:
+
+* More game templates
+* Visual timeline editor
+* Multiplayer classroom mode
+* Online sharing and community templates
+
+EduPlay Studio is evolving, and the Game Builder grows with it.
+
+---
+
+_End of Game Builder documentation_
