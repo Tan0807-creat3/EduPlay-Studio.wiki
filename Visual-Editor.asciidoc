@@ -1,0 +1,132 @@
+= Visual Editor
+:toc:
+:toclevels: 3
+:icons: font
+:sectanchors:
+:sectnums:
+:experimental:
+:imagesdir: images
+
+image::visual-editor-hero.png[Visual Editor,align=center,width=720]
+
+The *Visual Editor* is the heart of **EduPlay-Studio**.  
+It allows educators to design complete learning games visually — *no programming, no scripts, no headaches*.
+
+[quote, EduPlay-Studio Vision]
+____
+"Teaching ideas should flow freely — the editor should never get in the way."
+____
+
+== What is the Visual Editor?
+
+The Visual Editor is a *drag-and-drop workspace* where you:
+
+- Create and edit questions
+- Configure game behavior
+- Adjust visuals, timing, and scoring
+- Preview the game instantly
+
+Everything happens in one screen — clear, fast, and intuitive.
+
+image::visual-editor-overview.png[Editor Overview,align=center,width=720]
+
+== Editor Layout
+
+The Visual Editor is divided into **three coordinated panels**.
+
+=== Left Panel — Question List & Global Settings
+
+image::editor-left-panel.png[Left Panel,align=right,width=300]
+
+- List of all questions in the project
+- Reorder questions via drag & drop
+- Add / remove questions instantly
+- Global game settings:
+  * Time limits
+  * Shuffle questions
+  * Sound & music
+  * Game-specific options (Fishing, Millionaire, etc.)
+
+TIP: A clean question list helps teachers maintain lesson flow.
+
+=== Center Panel — Question Content & Game Configuration
+
+image::editor-center-panel.png[Center Panel,align=center,width=640]
+
+This is where creation happens.
+
+You can:
+
+- Edit question text
+- Add answers and mark the correct one
+- Write explanations for learning reinforcement
+- Switch between:
+  * Question editor
+  * Game configuration tabs
+
+Changes appear immediately in preview mode.
+
+=== Right Panel — Advanced Properties & Preview
+
+image::editor-right-panel.png[Right Panel,align=right,width=300]
+
+- Per-question options:
+  * Images
+  * Sounds
+  * Difficulty tags
+- Structural preview of the question
+- Visual confirmation before exporting
+
+TIP: Use this panel to fine-tune details without cluttering the main editor.
+
+== Real-Time Preview
+
+image::editor-preview.png[Live Preview,align=center,width=720]
+
+The Visual Editor supports *real-time preview*:
+
+- No need to export to test
+- See animations, timing, and transitions
+- Catch mistakes early
+
+This makes lesson design faster and more confident.
+
+== Designed for Teachers & Students
+
+The editor follows key design principles:
+
+- Minimal learning curve
+- Clear typography
+- Large clickable elements
+- Friendly colors for classroom use
+
+Inspired by:
+
+- Scratch (block-based logic)
+- Construct / GDevelop (visual workflows)
+- Modern educational platforms
+
+== Why It Matters
+
+Without the Visual Editor, creating educational games would require:
+
+- Coding knowledge
+- External tools
+- Long trial-and-error cycles
+
+With EduPlay-Studio’s Visual Editor:
+
+- Teachers focus on *content*, not technology
+- Students get *engaging learning experiences*
+- Ideas become playable games in minutes
+
+== Related Pages
+
+- link:Game_Builder.adoc[Game Builder]
+- link:Supported_Games.adoc[Supported Games]
+- link:Export_and_Publish.adoc[Export & Publish]
+
+== Ready to Create?
+
+Open EduPlay-Studio → click *New Project* →  
+and let the Visual Editor turn your lessons into games 🎮✨
