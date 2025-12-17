@@ -1,0 +1,113 @@
+= Game Builder
+:toc:
+:toclevels: 2
+:icons: font
+:sectnums:
+
+== Overview
+
+*Game Builder* is the core module of **EduPlay Studio**.
+
+It empowers educators, students, and creators to design interactive educational games *without needing advanced programming skills*.  
+From ideas to playable experiences — everything happens in one creative flow.
+
+Game Builder is where *learning meets play*.
+
+== Philosophy
+
+Education should not be static.  
+Games should not be shallow.
+
+Game Builder is built on three principles:
+
+* **Accessibility** – Anyone can create games.
+* **Creativity** – Ideas come first, tools adapt.
+* **Pedagogy** – Learning goals always lead the design.
+
+We don’t simplify education —  
+we *humanize* it.
+
+== Key Features
+
+=== Visual Game Editor
+
+* Drag-and-drop style interaction
+* Block-based logic inspired by Scratch
+* Clear, readable structure for game flow
+
+=== Question & Content Builder
+
+* Create custom questions and challenges
+* Supports multiple formats:
+** Multiple choice
+** True / False
+** Interactive logic-based tasks
+* Difficulty can be adjusted per level
+
+=== Game Logic System
+
+* Event-based triggers (start, correct answer, wrong answer, timeout)
+* Simple conditional logic
+* No-code / low-code approach
+
+=== Preview & Test Mode
+
+* Instantly preview your game
+* Test logic and flow before publishing
+* Immediate feedback for creators
+
+== Who Is It For?
+
+* **Teachers** – Create lessons that students want to play
+* **Students** – Learn by building, not just consuming
+* **Independent creators** – Prototype educational ideas fast
+* **Schools** – Customize content without vendor lock-in
+
+== Educational Foundations
+
+Game Builder is inspired by established learning theories:
+
+* Bloom’s Taxonomy
+* Gamification in education (Karl Kapp)
+* Learning through play (James Paul Gee)
+* Human-centered design (Don Norman)
+
+Games are not distractions —  
+they are *vehicles for understanding*.
+
+== Freedom & Licensing
+
+Game Builder is part of EduPlay Studio and follows a **free-to-use philosophy**:
+
+* Free for personal and educational use
+* No forced online accounts
+* No data tracking
+* Creators retain ownership of their content
+
+Assets used follow their respective licenses (e.g. Kenney Assets).
+
+== Vision Forward
+
+Today, Game Builder creates games.  
+Tomorrow, it builds *learning ecosystems*.
+
+Planned directions:
+
+* More game templates
+* Modular game mechanics
+* Community-shared game packs
+* Smarter feedback & analytics
+
+The journey is long —  
+but every meaningful game starts with a single idea.
+
+== Final Note
+
+Game Builder is not just a tool.  
+It is an invitation.
+
+To experiment.  
+To teach differently.  
+To learn with joy.
+
+Welcome to creation.
