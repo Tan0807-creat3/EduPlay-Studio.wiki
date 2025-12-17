@@ -1,0 +1,204 @@
+= EduPlay Studio – System Architecture
+:toc:
+:toclevels: 3
+:sectanchors:
+:sectnums:
+:icons: font
+:experimental:
+
+EduPlay Studio is designed with a *modular, scalable, and education-focused architecture*.
+The goal is to keep the system easy to understand for teachers, flexible for creators,
+and extensible for future growth.
+
+This document explains how EduPlay Studio is structured internally and how its main
+components interact with each other.
+
+---
+
+== 1. Architectural Overview
+
+EduPlay Studio follows a *layered and modular architecture*, separating responsibilities
+clearly between logic, presentation, data, and export systems.
+
+High-level layers:
+
+* Presentation Layer (Visual Editor & UI)
+* Core Logic Layer (Game Builder Engine)
+* Data Layer (Project & Question Models)
+* Export Layer (HTML5 / Python / Executable)
+* Optional AI Integration Layer
+
+This separation ensures stability, maintainability, and performance even as the project grows.
+
+---
+
+== 2. Core Components
+
+=== 2.1 Presentation Layer (Visual Editor)
+
+The Visual Editor is the main interaction point for users.
+
+Responsibilities:
+
+* Visual drag-and-drop editing
+* Question creation and configuration
+* Game settings and previews
+* Real-time validation of user input
+
+Design principles:
+
+* No coding required
+* Immediate visual feedback
+* Teacher-friendly workflows
+
+The editor communicates only with the Core Logic Layer, never directly with exporters.
+
+---
+
+=== 2.2 Core Logic Layer (Game Builder Engine)
+
+This layer is the *heart of EduPlay Studio*.
+
+Responsibilities:
+
+* Managing game rules and flow
+* Handling scoring, timing, and progression
+* Validating questions and configurations
+* Converting editor data into a unified internal format
+
+Key concept:
+All games share a *common abstract game model*.
+Specific game types (Quiz, Fishing Game, Millionaire) extend this model instead of duplicating logic.
+
+---
+
+=== 2.3 Data Layer
+
+The Data Layer defines how information is stored and transferred inside the application.
+
+Main data objects:
+
+* Project metadata
+* Question sets
+* Game configuration
+* Asset references (audio, images, effects)
+
+Characteristics:
+
+* Human-readable formats (e.g. JSON)
+* Easy to serialize and export
+* Version-tolerant for future updates
+
+This layer ensures projects can be reused, migrated, or exported without data loss.
+
+---
+
+=== 2.4 Export Layer
+
+The Export Layer transforms internal game data into runnable products.
+
+Supported outputs:
+
+* HTML5 (browser-based games)
+* Python / PyGame (offline execution)
+* Executable builds (via external tools)
+
+Responsibilities:
+
+* Packaging assets
+* Generating platform-specific code
+* Preserving gameplay logic across platforms
+
+Each exporter is isolated, allowing new export targets to be added without touching the editor.
+
+---
+
+=== 2.5 AI Integration Layer (Optional)
+
+AI features are implemented as a *non-intrusive extension layer*.
+
+Capabilities:
+
+* Question generation
+* Answer suggestion
+* Difficulty balancing
+* Explanation drafting
+
+Design rules:
+
+* AI never overwrites user content automatically
+* All AI output remains editable
+* Core system works fully without AI enabled
+
+This keeps EduPlay Studio reliable even without internet access or API keys.
+
+---
+
+== 3. Data Flow
+
+Typical workflow:
+
+. User edits content in the Visual Editor
+. Editor sends structured data to the Core Logic Layer
+. Core Logic validates and normalizes the data
+. Data is stored in the Data Layer format
+. Export Layer generates the final playable game
+
+This clear flow reduces bugs and improves long-term maintainability.
+
+---
+
+== 4. Performance Considerations
+
+EduPlay Studio is optimized for:
+
+* Low memory usage
+* Fast startup time
+* Smooth editor interaction
+* Stable performance on low-spec machines
+
+Strategies used:
+
+* Lazy loading of assets
+* Modular initialization
+* Avoiding unnecessary background processes
+
+Performance-critical code is isolated from UI logic to prevent interface slowdowns.
+
+---
+
+== 5. Scalability & Future Expansion
+
+The architecture supports future growth such as:
+
+* New game types
+* Additional export formats
+* Online classroom integration
+* Plugin-based extensions
+
+Because components are loosely coupled, new features can be added without rewriting existing systems.
+
+---
+
+== 6. Design Philosophy
+
+EduPlay Studio is built around three core ideas:
+
+* *Simplicity for educators*
+* *Flexibility for creators*
+* *Structure for long-term development*
+
+The architecture reflects these values by balancing usability with technical clarity.
+
+---
+
+== 7. Summary
+
+EduPlay Studio’s architecture ensures:
+
+* Clear separation of concerns
+* Reliable exports across platforms
+* Easy maintenance and extension
+* A stable foundation for educational innovation
+
+This structure allows EduPlay Studio to grow from a classroom tool into a full educational game creation platform.
