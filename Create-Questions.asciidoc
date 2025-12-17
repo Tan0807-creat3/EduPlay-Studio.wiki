@@ -1,0 +1,139 @@
+= Create Questions
+:toc:
+:toclevels: 3
+:sectnums:
+:icons: font
+:experimental:
+
+Create Questions is the core feature of *EduPlay Studio*, allowing teachers to design engaging, structured, and reusable question sets without any programming knowledge.
+
+This tool transforms traditional test questions into interactive game-ready content.
+
+---
+
+== Overview
+
+With **Create Questions**, teachers can:
+
+* Build question sets visually
+* Control difficulty, scoring, and timing
+* Reuse questions across multiple game types
+* Focus on pedagogy instead of technical setup
+
+Everything is designed to be *simple, fast, and classroom-ready*.
+
+---
+
+== Supported Question Types
+
+EduPlay Studio supports a wide range of question formats suitable for different subjects and age groups:
+
+* *Multiple Choice*  
+  Choose one correct answer from multiple options.
+
+* *True / False*  
+  Quick checks for concept understanding.
+
+* *Fill in the Blank*  
+  Encourage recall and precise thinking.
+
+* *Matching*  
+  Match terms, definitions, images, or concepts.
+
+* *Short Answer*  
+  Let students respond freely with short text.
+
+Each question type can be mixed freely within the same project.
+
+---
+
+== Creating a New Question
+
+Step-by-step workflow:
+
+. Open an existing project or create a new one.
+. Click *Add Question* in the question list panel.
+. Select the question type.
+. Enter:
+.. Question text
+.. Answer options (if applicable)
+.. Correct answer
+.. Optional explanation
+. Save and continue adding more questions.
+
+Questions are saved instantly and can be reordered at any time.
+
+---
+
+== Question Settings
+
+Each question includes detailed configuration options:
+
+* *Time Limit* per question
+* *Score Value*
+* *Show correct answer after submission*
+* *Shuffle answer options*
+* *Attach image or audio* (optional)
+
+These settings help tailor the experience to different learning objectives.
+
+---
+
+== Reusing Questions
+
+Questions are *game-independent*.
+
+This means:
+
+* One question set can be used in:
+** Classic Quiz
+** Fishing Game
+** Millionaire-style game
+* No need to rewrite questions for each game type
+* Changes update automatically across all supported games
+
+This saves time and ensures consistency.
+
+---
+
+== Best Practices for Teachers
+
+To maximize learning effectiveness:
+
+* Keep questions clear and concise
+* Avoid overly long sentences
+* Add explanations for correct answers
+* Balance easy and challenging questions
+* Test the game once before classroom use
+
+Remember: *The goal is understanding, not memorization.*
+
+---
+
+== Why It Matters
+
+Create Questions helps teachers:
+
+* Reduce preparation time
+* Increase student engagement
+* Adapt lessons quickly
+* Turn assessments into interactive experiences
+
+Instead of static worksheets, your questions become *playable learning moments*.
+
+---
+
+== Next Steps
+
+After creating questions, you can:
+
+* Choose a game template
+* Adjust game rules and difficulty
+* Export the game for classroom or online use
+
+Installation download link:  
+_(to be added manually)_
+
+---
+
+*EduPlay Studio — where questions become games.*
