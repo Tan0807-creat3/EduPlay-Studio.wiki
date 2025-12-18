@@ -1,0 +1,181 @@
+= Frequently Asked Questions (FAQ)
+:toc:
+:toclevels: 2
+:icons: font
+:sectanchors:
+
+This page answers common questions about *EduPlay Studio*,
+based on its current features and development direction.
+
+---
+
+== ❓ General
+
+=== What is EduPlay Studio?
+
+EduPlay Studio is a visual tool for creating educational quiz-based games.
+It is designed primarily for teachers and educators who want to build
+interactive learning content without programming knowledge.
+
+---
+
+=== Who is EduPlay Studio for?
+
+EduPlay Studio is suitable for:
+
+- Teachers at primary and secondary levels
+- Educators creating supplementary learning games
+- Students building small educational projects
+- Anyone interested in game-based learning
+
+---
+
+=== Do I need programming skills?
+
+No.  
+EduPlay Studio focuses on visual workflows and simple configuration.
+Basic computer skills are sufficient to create and publish games.
+
+---
+
+== 🎮 Game Creation
+
+=== What types of games can I create?
+
+Currently supported game modes:
+
+- Quiz Classic
+- Fishing Game
+- Quiz Millionaire
+
+Each mode is designed for different learning goals and classroom scenarios.
+
+---
+
+=== Can I customize the questions?
+
+Yes.  
+You can create, edit, and organize your own questions.
+EduPlay Studio also provides AI-assisted question generation to help you
+create content faster.
+
+---
+
+=== Does EduPlay Studio support multiple languages?
+
+Basic multi-language content is supported.
+AI-assisted generation may vary depending on language complexity.
+
+---
+
+== 📤 Publishing & Export
+
+=== Where can I publish my games?
+
+Currently, EduPlay Studio supports:
+
+- Publishing to a website
+- Exporting as HTML5
+
+These formats allow games to run directly in modern web browsers.
+
+---
+
+=== Can I use the games offline?
+
+Yes.  
+HTML5 exports can be opened offline in a browser after downloading,
+as long as all required files are kept together.
+
+---
+
+=== Does EduPlay Studio support desktop or mobile apps?
+
+Not at the moment.  
+Desktop and mobile app exports are planned for future versions,
+but are not available in the current release.
+
+---
+
+== 🧠 Classroom Use
+
+=== Can students play the game on their own devices?
+
+Yes.  
+Students can play the games on any device with a modern web browser,
+such as laptops, tablets, or desktop computers.
+
+---
+
+=== Can I track student progress?
+
+Currently, detailed student analytics are not available.
+This feature is planned for future updates.
+
+---
+
+=== Is internet access required in class?
+
+- Website publishing: Internet connection is required.
+- HTML5 export: Internet is not required after downloading.
+
+---
+
+== ⚙️ Technical
+
+=== What operating systems are supported?
+
+EduPlay Studio runs on Windows.
+Games created with EduPlay Studio run on any platform
+that supports modern web browsers.
+
+---
+
+=== Is my data stored online?
+
+No.  
+Projects are stored locally on your computer.
+There is currently no mandatory cloud synchronization.
+
+---
+
+== 🔮 Future & Development
+
+=== Is EduPlay Studio still under active development?
+
+Yes.  
+EduPlay Studio is actively developed with a focus on stability,
+usability, and real classroom needs.
+
+---
+
+=== Where can I suggest features or report bugs?
+
+You can:
+
+- Open an issue on GitHub
+- Join discussions in the GitHub repository
+
+Community feedback plays an important role in shaping future versions.
+
+---
+
+== 📄 Licensing
+
+=== Is EduPlay Studio free to use?
+
+Licensing details depend on the current release.
+Please refer to the LICENSE file in the repository for exact terms.
+
+---
+
+== 🤝 Support
+
+=== How can I get help?
+
+- Check this FAQ
+- Visit the Wiki
+- Open an issue on GitHub for technical problems
+
+---
+
