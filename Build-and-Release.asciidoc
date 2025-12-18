@@ -1,0 +1,154 @@
+= Build and Release
+:toc:
+:toclevels: 2
+:icons: font
+:sectanchors:
+:sectnums!:
+:experimental:
+
+EduPlay-Studio follows a clear and transparent build and release process to ensure stability, traceability, and long-term maintainability.
+This document describes how the project is built, versioned, and released, starting from the very first public version.
+
+---
+
+== Release Overview
+
+The current release is the **first official public version** of EduPlay-Studio.
+
+* **Version:** v1.0.0
+* **Release type:** Initial stable release
+* **Audience:** Teachers, students, and educational developers
+* **Distribution:** Standalone desktop application (offline-first)
+
+Version `v1.0.0` marks the point where EduPlay-Studio transitions from a development prototype into a usable and shareable educational product.
+
+---
+
+== Versioning Strategy
+
+EduPlay-Studio uses **Semantic Versioning** to manage releases in a predictable and professional way.
+
+The version format is:
+
+----
+MAJOR.MINOR.PATCH
+----
+
+For example:
+
+----
+1.0.0
+----
+
+Semantic Versioning specification:
+https://semver.org/spec/v1.0.0.html
+
+=== Meaning of Each Part
+
+- **MAJOR** version  
+  Increased when there are incompatible changes that may break existing projects or workflows.
+
+- **MINOR** version  
+  Increased when new features are added in a backward-compatible way.
+
+- **PATCH** version  
+  Increased when bugs are fixed or small improvements are made without changing functionality.
+
+---
+
+== Meaning of Version v1.0.0
+
+Version **v1.0.0** represents:
+
+- The first **stable and usable release**
+- Core features are complete and functional
+- The application architecture is established
+- APIs, project structure, and export formats are defined
+- Suitable for real classroom use and educational demonstrations
+
+This version sets the **baseline** for all future updates.
+
+---
+
+== Build Process
+
+EduPlay-Studio is built with a focus on clarity, reproducibility, and offline usability.
+
+The build process consists of the following steps:
+
+. Prepare the source code and project structure
+. Install required dependencies
+. Run and test the application locally
+. Package the application for distribution
+
+The application is primarily developed in **Python**, with a graphical interface powered by **PySide6** and game logic supported by **PyGame**.
+
+---
+
+== Dependency Management
+
+All required libraries are managed through a `requirements.txt` file.
+
+Key dependencies include:
+
+- PySide6 – Desktop GUI framework
+- PyGame – Game rendering and interaction
+- Google Generative AI – AI-assisted question generation
+- Jinja2 – Template rendering
+- Pillow – Image processing
+- SQLAlchemy – Data handling
+- OpenPyXL / python-docx / PyMuPDF – Document import and export
+
+This ensures that the build environment can be recreated consistently across different machines.
+
+---
+
+== Release Packaging
+
+Each release of EduPlay-Studio includes:
+
+- The main application executable or entry script
+- Required assets (images, sounds, templates)
+- Configuration files
+- Documentation files (README, Terms, License, Notice)
+
+The installer or packaged build is distributed separately.
+(The download link is provided outside of this documentation.)
+
+---
+
+== Stability and Maintenance
+
+Since this is the **initial release**, future updates may focus on:
+
+- Performance optimizations
+- New game templates
+- UI/UX improvements
+- Enhanced AI support
+- Better export and sharing options
+
+All future releases will strictly follow the Semantic Versioning rules to avoid confusion and ensure user trust.
+
+---
+
+== Future Release Plan (Overview)
+
+Planned version progression:
+
+- `v1.0.1` – Bug fixes and small improvements
+- `v1.1.0` – New features, backward compatible
+- `v2.0.0` – Major architectural or workflow changes
+
+Each release will be documented with clear change logs and version notes.
+
+---
+
+== Summary
+
+The **Build and Release** process of EduPlay-Studio is designed to be:
+
+- Clear and transparent
+- Easy to understand for non-technical users
+- Professional enough for long-term development
+
+Version **v1.0.0** is the foundation upon which EduPlay-Studio will continue to grow as a modern educational game-building platform.
