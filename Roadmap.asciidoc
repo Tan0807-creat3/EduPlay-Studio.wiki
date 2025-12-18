@@ -1,0 +1,166 @@
+= EduPlay Studio Roadmap
+:toc:
+:toclevels: 2
+:icons: font
+:sectanchors:
+:sectnums:
+
+This roadmap describes the planned development direction of *EduPlay Studio*,
+following *Semantic Versioning (MAJOR.MINOR.PATCH)*.
+
+Versioning reference: https://semver.org/spec/v1.0.0.html
+
+---
+
+== 🎯 Vision
+
+EduPlay Studio aims to become a leading platform for building educational games,
+making game-based learning accessible through intuitive visual tools,
+AI-assisted content creation, and flexible publishing options.
+
+---
+
+== 📦 Versioning Strategy (Semantic Versioning)
+
+EduPlay Studio follows the format:
+
+`MAJOR.MINOR.PATCH`
+
+- *MAJOR*: Incompatible changes, major architectural upgrades
+- *MINOR*: New features, backward compatible
+- *PATCH*: Bug fixes, performance improvements, minor refinements
+
+---
+
+== 🚀 Version 1.0.0 (Initial Release)
+
+*Status*: Released  
+*Type*: MAJOR release
+
+Key highlights:
+
+- Visual Editor for quiz-based educational games
+- Supported game modes:
+  - Quiz Classic
+  - Fishing Game
+  - Quiz Millionaire
+- HTML5 export (single-file & multi-file)
+- Python / PyGame export (offline gameplay)
+- Basic AI-assisted question generation
+- Local project storage
+- Beginner-friendly interface for teachers
+
+---
+
+== 🔧 Version 1.1.0 (Feature Expansion)
+
+*Target*: Q1 2026  
+*Type*: MINOR release
+
+Planned improvements:
+
+- Additional question types:
+  - Sorting / sequencing
+  - Matching enhancements
+  - Short answer improvements
+- UI refinements:
+  - Better small-screen support
+  - Improved text wrapping
+  - Theme polishing
+- AI enhancements:
+  - Multi-language question generation
+  - Difficulty-based question suggestions
+- Export improvements:
+  - Faster HTML export
+  - Better asset compression
+
+---
+
+== 🩹 Version 1.1.1 – 1.1.x (Stability Updates)
+
+*Type*: PATCH releases
+
+Focus areas:
+
+- Bug fixes from classroom usage
+- Performance optimization
+- Memory usage reduction
+- Minor UX adjustments based on teacher feedback
+- Export reliability improvements
+
+---
+
+== 🌟 Version 1.2.0 (Teaching & Analytics)
+
+*Target*: Q2 2026  
+*Type*: MINOR release
+
+Planned features:
+
+- Classroom-oriented tools:
+  - Assignment preparation
+  - Student usage tracking
+- Analytics:
+  - Question difficulty insights
+  - Class-level performance overview
+- Expanded template library:
+  - Subject-based templates
+  - Age-appropriate designs
+- Improved content organization and reuse
+
+---
+
+== 🏗️ Version 1.2.x (Maintenance Cycle)
+
+*Type*: PATCH releases
+
+- Export bug fixes
+- Template compatibility updates
+- AI prompt tuning
+- Stability improvements
+
+---
+
+== 🚀 Version 2.0.0 (Major Platform Upgrade)
+
+*Target*: Q3–Q4 2026  
+*Type*: MAJOR release
+
+Expected changes:
+
+- Major architecture refactor
+- Plugin-ready system design
+- Advanced AI integration
+- Optional cloud synchronization
+- Stronger separation between editor, engine, and exporter
+- Backward-incompatible changes may occur
+
+---
+
+== 🔮 Future Versions (3.x and beyond)
+
+Long-term exploration areas:
+
+- AR / VR educational experiences
+- Real-time collaboration
+- Community content marketplace
+- Advanced accessibility features
+- Large-scale classroom deployment tools
+
+---
+
+== 🤝 Community Feedback
+
+Roadmap priorities are influenced by:
+
+- GitHub Issues & Discussions
+- Teacher feedback from real classroom use
+- Student interaction data
+- Performance and stability metrics
+
+---
+
+== 🔗 Links
+
+- Source Code: https://github.com/Tan0807-creat3/EduPlay-Studio
+- Wiki Home: https://github.com/Tan0807-creat3/EduPlay-Studio/wiki
