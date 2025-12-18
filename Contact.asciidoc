@@ -1,0 +1,59 @@
+= Contact
+:icons: font
+
+We are always open to feedback, questions, and collaboration.
+If you need support, encounter a problem, or simply want to connect,
+please feel free to reach out through the channels below.
+
+---
+
+== 📧 Email
+
+You can contact EduPlay Studio via the following email addresses:
+
+- eduplay.line@hotmail.com  
+- eduplay.pro@hotmail.com  
+- tannguyenthanh498@gmail.com  
+- tanntfx37798@funix.edu.vn  
+
+Please choose the email address that best matches your purpose
+(general inquiries, development-related questions, or academic contact).
+
+---
+
+== 🐞 Bug Reports & Feature Requests
+
+If you discover a bug, experience unexpected behavior, or would like to
+suggest a new feature, GitHub Issues is the best place to start:
+
+- https://github.com/Tan0807-creat3/EduPlay-Studio/issues
+
+When submitting a report, providing details such as the application version,
+operating system, and steps to reproduce the issue will help us respond faster
+and more effectively.
+
+---
+
+== 💻 Source Code & Development
+
+The full source code of EduPlay Studio is publicly available on GitHub.
+You are welcome to explore, learn from, or contribute to the project:
+
+- https://github.com/Tan0807-creat3/EduPlay-Studio/
+
+---
+
+== 📘 Documentation & Wiki
+
+Detailed documentation, usage guides, and project updates can be found on
+the official Wiki:
+
+- https://github.com/Tan0807-creat3/EduPlay-Studio/wiki
+
+---
+
+== 🌱 A Final Word
+
+EduPlay Studio grows through conversation and shared effort.
+Every message, bug report, or suggestion helps shape a better tool
+for teaching, learning, and creative exploration.
