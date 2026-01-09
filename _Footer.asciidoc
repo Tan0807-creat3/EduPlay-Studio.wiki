@@ -22,7 +22,9 @@ a|
 a|
 *Community*
 - Open-source project
+
 - CC BY-NC 4.0 Licensed
+
 - Contributions welcome
 
 |===
