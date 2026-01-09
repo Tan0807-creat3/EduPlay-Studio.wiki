@@ -22,14 +22,14 @@ a|
 a|
 *Community*
 - Open-source project
-- MIT Licensed
+- CC BY-NC 4.0 Licensed
 - Contributions welcome
 
 |===
 '''
 
 [small]
-© 2026 *EduPlay Studio - Nguyen Thanh Tan* · Made with ❤️ for education  
+© 2026 *EduPlay Studio - Nguyễn Thanh Tân* · Made with ❤️ for education  
 _Free to use · Free to learn · Free to grow_
 
 ****
