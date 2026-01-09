@@ -6,7 +6,7 @@
 
 == Overview
 
-*EduPlay Studio* is an open-source educational game creation platform designed for teachers, students, and independent developers.
+*EduPlay Studio* is a source-available educational game creation platform designed for teachers, students, and independent developers.
 
 The project focuses on one core philosophy:
 
@@ -30,7 +30,7 @@ EduPlay Studio aims to:
 - Blend *game design thinking* with *educational theory*
 
 This project is built with a long-term vision:  
-to become a **lightweight, flexible, and open educational game ecosystem**.
+to become a **lightweight, flexible, and community-driven educational game ecosystem**.
 
 ---
 
@@ -41,7 +41,7 @@ to become a **lightweight, flexible, and open educational game ecosystem**.
 * Multiple game templates
 * Interactive UI with animations and sound
 * Offline-friendly desktop application
-* Fully free & open-source (MIT License)
+* Free for learning, experimentation, and contribution
 
 ---
 
@@ -70,14 +70,17 @@ These references are used for *learning and inspiration only*, not direct copyin
 
 ---
 
-== Open Source & Freedom
+== License & Usage
 
-EduPlay Studio is:
-- Free to use
-- Free to modify
-- Free to distribute
+EduPlay Studio is **source-available**, meaning:
 
-Licensed under the *MIT License*, the project encourages community contribution and educational reuse.
+- The source code is publicly available
+- You are free to study, modify, and contribute
+- You may use the project for learning and educational purposes
+
+**Commercial use, selling, sublicensing, or using this project as part of a paid product or service is NOT permitted without explicit permission from the author.**
+
+Please see the `LICENSE` file for full details.
 
 ---
 
@@ -86,7 +89,7 @@ Licensed under the *MIT License*, the project encourages community contribution 
 The project is under active development.  
 Features are continuously refined based on feedback, experiments, and real classroom use.
 
-Contributions, ideas, and discussions are always welcome.
+Contributions, ideas, and discussions are welcome within the scope of the license.
 
 ---
 
@@ -96,8 +99,8 @@ EduPlay Studio is developed and maintained by an independent student developer w
 
 - Educational technology
 - Game-based learning
-- Open-source software
 - Creative coding
+- Community-driven software
 
 This project represents learning not only for users, but also for the creator.
 
