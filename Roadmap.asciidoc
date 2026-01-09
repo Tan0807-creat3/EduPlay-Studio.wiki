@@ -54,7 +54,7 @@ Key highlights:
 
 == 🔧 Version 1.1.0 (Feature Expansion)
 
-*Target*: Q1 2026  
+*Target*: Q2 2026  
 *Type*: MINOR release
 
 Planned improvements:
@@ -92,7 +92,7 @@ Focus areas:
 
 == 🌟 Version 1.2.0 (Teaching & Analytics)
 
-*Target*: Q2 2026  
+*Target*: Q3 2026  
 *Type*: MINOR release
 
 Planned features:
@@ -123,7 +123,7 @@ Planned features:
 
 == 🚀 Version 2.0.0 (Major Platform Upgrade)
 
-*Target*: Q3–Q4 2026  
+*Target*: Q4 2026 – Q1 2027
 *Type*: MAJOR release
 
 Expected changes:
