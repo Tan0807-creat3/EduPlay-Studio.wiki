@@ -41,7 +41,7 @@
 ---
 
 == 📜 Legal
-* link:License[📄 License (MIT)]
+* link:License[📄 License (CC BY-NC 4.0)]
 * link:Credits[❤️ Credits & Acknowledgements]
 
 ---
