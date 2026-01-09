@@ -4,34 +4,39 @@
 :icons: font
 :sectanchors:
 
-EduPlay Studio is released under the **MIT License**.
-This page explains the licensing terms and conditions for using the application.
+EduPlay Studio is released as a **source-available project**.
+This page explains the licensing terms and conditions for using the application
+and its source code.
 
 ---
 
-== 📄 License (MIT)
+== 📄 License (Non-Commercial)
 
-The source code of EduPlay Studio is licensed under the **MIT License**.
+The source code of EduPlay Studio is made publicly available for
+**learning, modification, and community contribution purposes**.
 
-This means you are free to:
+This means you are allowed to:
 
-- Use
-- Copy
-- Modify
-- Merge
-- Publish
-- Distribute
-- Sublicense
+- View and study the source code
+- Modify the source code for personal or educational use
+- Contribute improvements to the project
+- Share the source code in non-commercial contexts
 
-The software, subject to the conditions stated in the MIT License.
+However, the following actions are **strictly prohibited** without
+explicit written permission from the author:
 
-Please refer to the LICENSE file in the repository for full license text.
+- Commercial use
+- Selling or reselling the software
+- Sublicensing
+- Using the software as part of a paid product or service
+
+Please refer to the `LICENSE` file in the repository for full legal details.
 
 ---
 
 == 📜 Terms of Use – EduPlay Studio
 
-*Last updated:* 17/12/2025
+*Last updated:* 2026
 
 Welcome to **EduPlay Studio**, an educational application designed to support
 teachers and learners in creating and experiencing interactive learning games.
@@ -46,7 +51,8 @@ If you do not agree, please discontinue use of the application.
 
 - *Application*: The compiled and distributed EduPlay Studio application,
   including its interface, features, and bundled resources.
-- *User*: Any individual or organization using the application.
+- *Source Code*: The publicly available source code of EduPlay Studio.
+- *User*: Any individual or organization using the application or source code.
 - *Content*: Any questions, text, images, audio, data, or materials created
   or imported by users within the application.
 
@@ -60,8 +66,8 @@ EduPlay Studio is intended solely for:
 - Creating and delivering interactive learning activities
 - Supporting teaching, learning, and knowledge presentation
 
-Users must not use the application for illegal activities or purposes contrary
-to educational ethics and social norms.
+The application and its source code must not be used for commercial,
+exploitative, or illegal purposes.
 
 ---
 
@@ -74,6 +80,7 @@ Users acknowledge and agree that they:
   - Violates any applicable law or regulation
   - Is offensive, violent, pornographic, or discriminatory
   - Infringes intellectual property or privacy rights of others
+- Will not attempt to bypass licensing restrictions or technical safeguards
 - Will not intentionally disrupt the normal operation of the application
 
 ---
@@ -81,10 +88,10 @@ Users acknowledge and agree that they:
 === 4. Intellectual Property
 
 - EduPlay Studio does **not claim ownership** over user-generated content.
-- The name, logo, visual identity, and official releases of EduPlay Studio
-  remain the property of EduPlay Studio.
-- These Terms do **not** restrict any rights granted under the **MIT License**
-  governing the source code.
+- The name, logo, visual identity, and official builds of EduPlay Studio
+  remain the intellectual property of the author.
+- The source code is licensed under a **non-commercial, source-available license**
+  as described in the LICENSE file.
 
 ---
 
@@ -92,7 +99,7 @@ Users acknowledge and agree that they:
 
 - Users retain full ownership of their content.
 - By using the application, users grant EduPlay Studio permission to store,
-  process, and display content **only for functional purposes**.
+  process, and display content **only for functional and educational purposes**.
 - EduPlay Studio does not monitor, verify, or endorse user-generated content.
 
 ---
@@ -133,7 +140,7 @@ for any damages arising from the use or inability to use the application.
 === 9. Termination
 
 EduPlay Studio may restrict or terminate access to the application
-if these Terms are violated.
+or revoke usage rights if these Terms or the LICENSE are violated.
 
 Users may stop using the application at any time by uninstalling it.
 
@@ -158,6 +165,7 @@ If any provision is found invalid, the remaining provisions shall remain in effe
 === 12. Contact Information
 
 *EduPlay Studio*  
+Author: Nguyễn Thanh Tân  
 Email: eduplay.line@hotmail.com  
 Repository: https://github.com/Tan0807-creat3/EduPlay-Studio
 
