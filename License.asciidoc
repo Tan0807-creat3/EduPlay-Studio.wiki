@@ -166,7 +166,9 @@ If any provision is found invalid, the remaining provisions shall remain in effe
 
 *EduPlay Studio*  
 Author: Nguyễn Thanh Tân  
+
 Email: eduplay.line@hotmail.com  
+
 Repository: https://github.com/Tan0807-creat3/EduPlay-Studio
 
 ---
