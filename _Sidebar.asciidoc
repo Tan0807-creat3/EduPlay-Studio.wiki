@@ -1,54 +1,53 @@
 = EduPlay Studio Wiki
-:toc: macro
 
 == 🏠 Home
 
-* xref:Home[Home]
+* link:Home[Home]
 
 == 🚀 Getting Started
 
-* xref:Introduction[Introduction]
-* xref:Installation[Installation]
-* xref:First-Launch[First Launch]
-* xref:Your-First-Project[Your First Project]
+* link:Introduction[Introduction]
+* link:Installation[Installation]
+* link:First-Launch[First Launch]
+* link:Your-First-Project[Your First Project]
 
 == 🎮 User Guide
 
-* xref:Workspace-Overview[Workspace Overview]
-* xref:Project-Management[Project Management]
-* xref:Scene-Editor[Scene Editor]
-* xref:Asset-Library[Asset Library]
-* xref:Behaviors-and-Events[Behaviors & Events]
-* xref:Preview[Preview]
-* xref:Publishing-Projects[Publishing Projects]
+* link:Workspace-Overview[Workspace Overview]
+* link:Project-Management[Project Management]
+* link:Scene-Editor[Scene Editor]
+* link:Asset-Library[Asset Library]
+* link:Behaviors-and-Events[Behaviors & Events]
+* link:Preview[Preview]
+* link:Publishing-Projects[Publishing Projects]
 
 == 📚 Reference
 
-* xref:Menu-Reference[Menu Reference]
-* xref:Toolbar-Reference[Toolbar Reference]
-* xref:Settings[Settings]
-* xref:Keyboard-Shortcuts[Keyboard Shortcuts]
-* xref:Supported-File-Formats[Supported File Formats]
-* xref:Project-Structure[Project Structure]
+* link:Menu-Reference[Menu Reference]
+* link:Toolbar-Reference[Toolbar Reference]
+* link:Settings[Settings]
+* link:Keyboard-Shortcuts[Keyboard Shortcuts]
+* link:Supported-File-Formats[Supported File Formats]
+* link:Project-Structure[Project Structure]
 
 == 🛠 Troubleshooting
 
-* xref:Installation-Issues[Installation Issues]
-* xref:Build-Errors[Build Errors]
-* xref:Asset-Problems[Asset Problems]
-* xref:Update-Issues[Update Issues]
-* xref:Performance-Issues[Performance Issues]
+* link:Installation-Issues[Installation Issues]
+* link:Build-Errors[Build Errors]
+* link:Asset-Problems[Asset Problems]
+* link:Update-Issues[Update Issues]
+* link:Performance-Issues[Performance Issues]
 
 == ❓ FAQ
 
-* xref:Frequently-Asked-Questions[Frequently Asked Questions]
+* link:Frequently-Asked-Questions[Frequently Asked Questions]
 
 == 📝 Release Notes
 
-* xref:Changelog[Changelog]
-* xref:Version-History[Version History]
+* link:Changelog[Changelog]
+* link:Version-History[Version History]
 
 == ❤️ Support
 
-* xref:Report-a-Bug[Report a Bug]
-* xref:Feature-Requests[Feature Requests]
+* link:Report-a-Bug[Report a Bug]
+* link:Feature-Requests[Feature Requests]
