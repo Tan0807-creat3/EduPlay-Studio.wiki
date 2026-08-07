@@ -1,0 +1,166 @@
+= Workspace Overview
+:toc:
+:toclevels: 2
+:icons: font
+
+The workspace is the primary environment where you create, edit, and manage educational projects in EduPlay Studio. Understanding each part of the workspace will help you work more efficiently and navigate the editor with confidence.
+
+== Workspace Layout
+
+The default workspace is organized into several functional areas.
+
+image::images/workspace-overview.png[Workspace Overview, align="center"]
+
+NOTE: The appearance of the workspace may vary depending on the application version and your personal preferences.
+
+== Main Components
+
+The workspace consists of the following components:
+
+[cols="1,3",options="header"]
+|===
+|Component |Description
+
+|Menu Bar
+|Provides access to all commands and application features.
+
+|Toolbar
+|Contains shortcuts for commonly used tools and actions.
+
+|Project Explorer
+|Displays the project's folders, scenes, and assets.
+
+|Scene Editor
+|The main design area where interactive scenes are created.
+
+|Properties Panel
+|Shows the properties of the currently selected object.
+
+|Status Bar
+|Displays application status, notifications, and useful information.
+|===
+
+== Menu Bar
+
+The Menu Bar provides access to every major feature available in EduPlay Studio.
+
+Typical menus include:
+
+* File
+* Edit
+* View
+* Project
+* Build
+* Tools
+* Settings
+* Help
+
+Most commands available from the toolbar can also be accessed through the Menu Bar.
+
+== Toolbar
+
+The Toolbar provides quick access to frequently used actions.
+
+Common tools include:
+
+* New Project
+* Open Project
+* Save
+* Undo
+* Redo
+* Preview
+* Publish
+
+TIP: Hover over any toolbar button to display a tooltip describing its function.
+
+== Project Explorer
+
+The Project Explorer displays the structure of the current project.
+
+Typical items include:
+
+* Scenes
+* Assets
+* Audio
+* Images
+* Videos
+* Project Settings
+
+From here, you can create, rename, duplicate, or delete project resources.
+
+== Scene Editor
+
+The Scene Editor is the central workspace used to build educational activities.
+
+Within the Scene Editor you can:
+
+* Add objects
+* Move and resize elements
+* Arrange layers
+* Align objects
+* Edit text
+* Configure interactions
+
+Most of your development time will be spent in this area.
+
+== Properties Panel
+
+The Properties Panel displays editable information about the currently selected object.
+
+Depending on the selected object, you can modify:
+
+* Name
+* Position
+* Size
+* Rotation
+* Appearance
+* Visibility
+* Behavior
+* Custom properties
+
+Changes are applied immediately.
+
+== Status Bar
+
+The Status Bar provides useful information while working.
+
+Typical information includes:
+
+* Current project status
+* Selected object
+* Zoom level
+* Notifications
+* Build progress
+* Background tasks
+
+== Workspace Customization
+
+EduPlay Studio allows you to customize your workspace for a more comfortable workflow.
+
+Available customization options include:
+
+* Resize panels
+* Collapse or expand panels
+* Change the application theme
+* Adjust interface scaling
+* Show or hide specific panels
+
+These settings are saved automatically.
+
+TIP: Arrange the workspace according to your workflow to improve productivity.
+
+== Navigation Tips
+
+To work efficiently inside the editor:
+
+* Save your project frequently.
+* Organize assets into folders.
+* Name scenes clearly.
+* Use keyboard shortcuts whenever possible.
+* Preview your project regularly.
+
+Following these practices will help keep projects organized and easier to maintain.
+
+== Next Step
+
+Now that you are familiar with the workspace, continue with link:Project-Management[Project Management] to learn how to create, organize, and manage projects effectively.
