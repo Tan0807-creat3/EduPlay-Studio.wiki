@@ -7,48 +7,48 @@
 
 == 🚀 Getting Started
 
-* xref:Introduction.adoc[Introduction]
-* xref:Installation.adoc[Installation]
-* xref:First-Launch.adoc[First Launch]
-* xref:Your-First-Project.adoc[Your First Project]
+* xref:Introduction[Introduction]
+* xref:Installation[Installation]
+* xref:First-Launch[First Launch]
+* xref:Your-First-Project[Your First Project]
 
 == 🎮 User Guide
 
-* xref:Workspace-Overview.adoc[Workspace Overview]
-* xref:Project-Management.adoc[Project Management]
-* xref:Scene-Editor.adoc[Scene Editor]
-* xref:Asset-Library.adoc[Asset Library]
-* xref:Behaviors-and-Events.adoc[Behaviors & Events]
-* xref:Preview.adoc[Preview]
-* xref:Publishing-Projects.adoc[Publishing Projects]
+* xref:Workspace-Overview[Workspace Overview]
+* xref:Project-Management[Project Management]
+* xref:Scene-Editor[Scene Editor]
+* xref:Asset-Library[Asset Library]
+* xref:Behaviors-and-Events[Behaviors & Events]
+* xref:Preview[Preview]
+* xref:Publishing-Projects[Publishing Projects]
 
 == 📚 Reference
 
-* xref:Menu-Reference.adoc[Menu Reference]
-* xref:Toolbar-Reference.adoc[Toolbar Reference]
-* xref:Settings.adoc[Settings]
-* xref:Keyboard-Shortcuts.adoc[Keyboard Shortcuts]
-* xref:Supported-File-Formats.adoc[Supported File Formats]
-* xref:Project-Structure.adoc[Project Structure]
+* xref:Menu-Reference[Menu Reference]
+* xref:Toolbar-Reference[Toolbar Reference]
+* xref:Settings[Settings]
+* xref:Keyboard-Shortcuts[Keyboard Shortcuts]
+* xref:Supported-File-Formats[Supported File Formats]
+* xref:Project-Structure[Project Structure]
 
 == 🛠 Troubleshooting
 
-* xref:Installation-Issues.adoc[Installation Issues]
-* xref:Build-Errors.adoc[Build Errors]
-* xref:Asset-Problems.adoc[Asset Problems]
-* xref:Update-Issues.adoc[Update Issues]
-* xref:Performance-Issues.adoc[Performance Issues]
+* xref:Installation-Issues[Installation Issues]
+* xref:Build-Errors[Build Errors]
+* xref:Asset-Problems[Asset Problems]
+* xref:Update-Issues[Update Issues]
+* xref:Performance-Issues[Performance Issues]
 
 == ❓ FAQ
 
-* xref:Frequently-Asked-Questions.adoc[Frequently Asked Questions]
+* xref:Frequently-Asked-Questions[Frequently Asked Questions]
 
 == 📝 Release Notes
 
-* xref:Changelog.adoc[Changelog]
-* xref:Version-History.adoc[Version History]
+* xref:Changelog[Changelog]
+* xref:Version-History[Version History]
 
 == ❤️ Support
 
-* xref:Report-a-Bug.adoc[Report a Bug]
-* xref:Feature-Requests.adoc[Feature Requests]
+* xref:Report-a-Bug[Report a Bug]
+* xref:Feature-Requests[Feature Requests]
