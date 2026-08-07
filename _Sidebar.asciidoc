@@ -1,55 +1,54 @@
-= EduPlay Studio
-*Learn by Playing • Create by Teaching*
+= EduPlay Studio Wiki
+:toc: macro
 
----
+== 🏠 Home
 
-== 🚀 Overview
-* link:Home[🏠 Home]
-* link:Getting-Started[📘 Getting Started]
-* link:About[ℹ️ About EduPlay Studio]
+* xref:Home.adoc[Home]
 
----
+== 🚀 Getting Started
 
-== 🎮 Features
-* link:Game-Builder[🧩 Game Builder]
-* link:Supported-Games[🎲 Supported Game Types]
-* link:Visual-Editor[🖌️ Visual Editor]
-* link:Performance[⚡ Performance & Optimization]
+* xref:Introduction.adoc[Introduction]
+* xref:Installation.adoc[Installation]
+* xref:First-Launch.adoc[First Launch]
+* xref:Your-First-Project.adoc[Your First Project]
 
----
+== 🎮 User Guide
 
-== 🧠 For Educators
-* link:Teacher-Guide[👩‍🏫 Teacher Guide]
-* link:Create-Questions[✍️ Create Custom Questions]
-* link:Classroom-Use[🏫 Classroom Use Cases]
+* xref:Workspace-Overview.adoc[Workspace Overview]
+* xref:Project-Management.adoc[Project Management]
+* xref:Scene-Editor.adoc[Scene Editor]
+* xref:Asset-Library.adoc[Asset Library]
+* xref:Behaviors-and-Events.adoc[Behaviors & Events]
+* xref:Preview.adoc[Preview]
+* xref:Publishing-Projects.adoc[Publishing Projects]
 
----
+== 📚 Reference
 
-== 🛠️ Development
-* link:Architecture[🏗️ Architecture]
-* link:Tech-Stack[🧰 Tech Stack]
-* link:Build-and-Release[📦 Build & Release]
-* link:Roadmap[🛤️ Roadmap]
+* xref:Menu-Reference.adoc[Menu Reference]
+* xref:Toolbar-Reference.adoc[Toolbar Reference]
+* xref:Settings.adoc[Settings]
+* xref:Keyboard-Shortcuts.adoc[Keyboard Shortcuts]
+* xref:Supported-File-Formats.adoc[Supported File Formats]
+* xref:Project-Structure.adoc[Project Structure]
 
----
+== 🛠 Troubleshooting
 
-== 📚 Documentation
-* link:Wiki-Index[📖 Wiki Index]
-* link:FAQ[❓ FAQ]
-* link:Troubleshooting[🧯 Troubleshooting]
+* xref:Installation-Issues.adoc[Installation Issues]
+* xref:Build-Errors.adoc[Build Errors]
+* xref:Asset-Problems.adoc[Asset Problems]
+* xref:Update-Issues.adoc[Update Issues]
+* xref:Performance-Issues.adoc[Performance Issues]
 
----
+== ❓ FAQ
 
-== 📜 Legal
-* link:License[📄 License (PolyForm Noncommercial License 1.0.0)]
-* link:Credits[❤️ Credits & Acknowledgements]
+* xref:Frequently-Asked-Questions.adoc[Frequently Asked Questions]
 
----
+== 📝 Release Notes
 
-== 🌐 Community
-* https://github.com/Tan0807-creat3/EduPlay-Studio[⭐ GitHub Repository]
-* link:Contact[📬 Contact & Support]
+* xref:Changelog.adoc[Changelog]
+* xref:Version-History.adoc[Version History]
 
----
+== ❤️ Support
 
-[small]#© EduPlay Studio • Open • Free • For Education#
+* xref:Report-a-Bug.adoc[Report a Bug]
+* xref:Feature-Requests.adoc[Feature Requests]
