@@ -3,7 +3,7 @@
 
 == 🏠 Home
 
-* xref:Home.adoc[Home]
+* xref:Home[Home]
 
 == 🚀 Getting Started
 
