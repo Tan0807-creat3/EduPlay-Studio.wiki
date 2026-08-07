@@ -1,44 +1,139 @@
 = EduPlay Studio
-:toc: macro
+:toc:
 :toclevels: 2
 :icons: font
-:sectanchors:
-:imagesdir: images
 
+Turn lessons into games. Turn questions into experiences.
 
-[quote, EduPlay Studio]
-____
-Turn lessons into games.  
-Turn questions into experiences.
-____
+****
+EduPlay Studio is a visual educational game creator that enables teachers and students to design engaging learning activities without writing code.
 
-EduPlay Studio is a *free educational game creator* that helps teachers and students build interactive learning games — *without programming*.
+Whether you're creating simple quizzes, interactive presentations, classroom games, or complete educational experiences, EduPlay Studio provides the tools you need in one intuitive workspace.
+****
 
-From simple quizzes to playful fishing games and “Who Wants to Be a Millionaire”-style challenges, EduPlay Studio makes learning *visual, joyful, and memorable*.
+== Welcome
 
-toc::[]
+Welcome to the official EduPlay Studio Wiki.
 
-== What is EduPlay Studio?
+This documentation provides everything you need to install, learn, and master EduPlay Studio—from creating your first project to publishing finished educational games.
 
-EduPlay Studio allows educators to:
+Whether you are a teacher, student, or content creator, this guide will help you get started quickly and make the most of every feature.
 
-* Create learning games in minutes
-* Engage students through play
-* Export games to web or offline formats
-* Focus on teaching — not coding
+== Documentation
 
-It is designed for *real classrooms*, *real teachers*, and *real learners*.
+=== 🚀 Getting Started
 
-== Who is it for?
+Learn the basics of EduPlay Studio.
 
-* 👩‍🏫 Teachers — create engaging lessons easily
-* 👨‍🎓 Students — learn through interaction and fun
-* 🏫 Schools — modernize digital learning
-* 🎮 Educational creators — prototype learning games fast
+* link:Introduction[Introduction]
+* link:Installation[Installation]
+* link:First-Launch[First Launch]
+* link:Your-First-Project[Your First Project]
 
-== Start your journey
+=== 🎮 User Guide
 
-* 👉 Learn *why* EduPlay Studio exists
-* 👉 Explore game templates
-* 👉 See how AI helps teachers
-* 👉 Create your first game in minutes
+Learn how to use every major feature.
+
+* link:Workspace-Overview[Workspace Overview]
+* link:Project-Management[Project Management]
+* link:Scene-Editor[Scene Editor]
+* link:Asset-Library[Asset Library]
+* link:Behaviors-and-Events[Behaviors & Events]
+* link:Preview[Preview]
+* link:Publishing-Projects[Publishing Projects]
+
+=== 📚 Reference
+
+Detailed technical references.
+
+* link:Menu-Reference[Menu Reference]
+* link:Toolbar-Reference[Toolbar Reference]
+* link:Settings[Settings]
+* link:Keyboard-Shortcuts[Keyboard Shortcuts]
+* link:Supported-File-Formats[Supported File Formats]
+* link:Project-Structure[Project Structure]
+
+=== 🛠 Troubleshooting
+
+Need help solving a problem?
+
+* link:Installation-Issues[Installation Issues]
+* link:Build-Errors[Build Errors]
+* link:Asset-Problems[Asset Problems]
+* link:Update-Issues[Update Issues]
+* link:Performance-Issues[Performance Issues]
+
+=== ❓ FAQ
+
+Find answers to frequently asked questions.
+
+* link:Frequently-Asked-Questions[Frequently Asked Questions]
+
+=== ❤️ Support
+
+Need assistance or want to contribute?
+
+* link:Report-a-Bug[Report a Bug]
+* link:Feature-Requests[Feature Requests]
+
+== Quick Workflow
+
+[source,text]
+----
+Create Project
+      │
+      ▼
+Import Assets
+      │
+      ▼
+Design Scene
+      │
+      ▼
+Add Behaviors
+      │
+      ▼
+Preview
+      │
+      ▼
+Publish
+----
+
+== Features
+
+* Visual drag-and-drop editor
+* Educational game templates
+* Asset management
+* Interactive behaviors and events
+* Live preview
+* HTML5 and PowerPoint publishing
+* Modern project management
+* Automatic updates
+
+== System Requirements
+
+[cols="1,3"]
+|===
+|Operating System |Windows 10 or later
+|Processor |64-bit CPU
+|Memory |4 GB RAM minimum (8 GB recommended)
+|Storage |500 MB available space
+|Display |1280 × 720 or higher
+|===
+
+== Latest Release
+
+[cols="1,2"]
+|===
+|Version |1.0.0
+|Release Type |Stable
+|License |PolyForm Noncommercial
+|Platform |Windows
+|===
+
+TIP: New to EduPlay Studio? Start with link:Introduction[Introduction] before creating your first project.
+
+== License
+
+EduPlay Studio is distributed under the PolyForm Noncommercial License.
+
+See the LICENSE file included with the software for complete licensing information.
