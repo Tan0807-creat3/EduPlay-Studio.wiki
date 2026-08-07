@@ -1,0 +1,136 @@
+= First Launch
+:toc:
+:toclevels: 2
+:icons: font
+
+This chapter introduces the first-time experience of EduPlay Studio. You'll learn about the Welcome Screen, the main workspace, and the essential steps before creating your first project.
+
+== Launching EduPlay Studio
+
+After installation, you can start EduPlay Studio from:
+
+* Windows Start Menu
+* Desktop shortcut
+* Installation directory
+
+During startup, the application initializes its components, loads user preferences, and prepares the workspace.
+
+NOTE: The first launch may take slightly longer than usual while the application completes its initial setup.
+
+== Welcome Screen
+
+The Welcome Screen is displayed when EduPlay Studio starts. It provides quick access to common tasks.
+
+Available options include:
+
+* Create a New Project
+* Open an Existing Project
+* Open Recent Projects
+* Check for Updates
+* View Documentation
+* Exit the Application
+
+TIP: You can disable the Welcome Screen from the application settings if you prefer to open directly into the editor.
+
+== Main Workspace
+
+After opening or creating a project, the main workspace appears.
+
+The workspace consists of several areas designed to improve your workflow.
+
+[cols="1,3",options="header"]
+|===
+|Component |Description
+
+|Menu Bar
+|Provides access to every command available in the application.
+
+|Toolbar
+|Offers quick access to frequently used tools and actions.
+
+|Project Explorer
+|Displays the project's structure, including scenes, assets, and resources.
+
+|Scene Editor
+|The primary workspace where interactive scenes are created and edited.
+
+|Properties Panel
+|Displays editable properties for the currently selected object.
+
+|Status Bar
+|Shows application status, notifications, and useful information.
+|===
+
+== Configuring the Workspace
+
+Before starting your first project, you may want to personalize the application.
+
+Recommended settings include:
+
+* Language
+* Theme
+* Auto Save
+* Default Project Location
+* Update Preferences
+
+These settings can be modified at any time.
+
+TIP: Enable Auto Save to reduce the risk of losing unsaved work.
+
+== Creating Your First Project
+
+To create a project:
+
+. Click *New Project*.
+. Enter a project name.
+. Select a project location.
+. Choose a template or create a blank project.
+. Click *Create*.
+
+EduPlay Studio automatically generates the required project structure.
+
+== Opening an Existing Project
+
+To continue working on a previous project:
+
+. Click *Open Project*.
+. Browse to the project directory.
+. Select the project file.
+. Click *Open*.
+
+Recently opened projects are also available from the Welcome Screen.
+
+== Basic Navigation
+
+The editor supports intuitive navigation.
+
+Common actions include:
+
+* Selecting objects
+* Moving objects
+* Zooming the canvas
+* Panning the workspace
+* Switching between panels
+* Editing object properties
+
+Learning these basic interactions will make designing projects faster and more efficient.
+
+== Before You Continue
+
+Before moving to the next chapter, ensure that you can:
+
+* Launch EduPlay Studio successfully.
+* Create a new project.
+* Open an existing project.
+* Navigate the workspace.
+* Locate the Scene Editor.
+* Locate the Project Explorer.
+* Save your project.
+
+If you encounter any problems, see link:Installation-Issues[Installation Issues].
+
+== Next Step
+
+You are now familiar with the EduPlay Studio interface and ready to begin building your first project.
+
+Continue with link:Your-First-Project[Your First Project] to create your first educational game.
