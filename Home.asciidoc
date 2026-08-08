@@ -1,139 +1,221 @@
 = EduPlay Studio
 :toc:
 :toclevels: 2
-:icons: font
 
-Turn lessons into games. Turn questions into experiences.
+EduPlay Studio is an interactive content creation tool designed for educators and instructional designers.
 
-****
-EduPlay Studio is a visual educational game creator that enables teachers and students to design engaging learning activities without writing code.
-
-Whether you're creating simple quizzes, interactive presentations, classroom games, or complete educational experiences, EduPlay Studio provides the tools you need in one intuitive workspace.
-****
+It provides a visual environment for designing interactive learning experiences with minimal programming, including interactive lessons, quizzes, and presentation assets for web and desktop environments.
 
 == Welcome
 
-Welcome to the official EduPlay Studio Wiki.
+Welcome to the EduPlay Studio Wiki.
 
-This documentation provides everything you need to install, learn, and master EduPlay Studio—from creating your first project to publishing finished educational games.
-
-Whether you are a teacher, student, or content creator, this guide will help you get started quickly and make the most of every feature.
+This documentation covers the complete workflow, from installation and project creation to scene editing, asset management, publishing, troubleshooting, and best practices.
 
 == Documentation
 
 === 🚀 Getting Started
 
-Learn the basics of EduPlay Studio.
+Start here if you are new to EduPlay Studio.
 
-* link:Introduction[Introduction]
-* link:Installation[Installation]
-* link:First-Launch[First Launch]
-* link:Your-First-Project[Your First Project]
+* link:Overview[Overview]
+* link:Installation-Setup[Installation & Setup]
+* link:Getting-Started[Getting Started]
 
 === 🎮 User Guide
 
-Learn how to use every major feature.
+Learn how to work with the main EduPlay Studio tools.
 
 * link:Workspace-Overview[Workspace Overview]
-* link:Project-Management[Project Management]
 * link:Scene-Editor[Scene Editor]
 * link:Asset-Library[Asset Library]
-* link:Behaviors-and-Events[Behaviors & Events]
-* link:Preview[Preview]
 * link:Publishing-Projects[Publishing Projects]
 
-=== 📚 Reference
+=== ⚙️ Settings & Reference
 
-Detailed technical references.
+Configure EduPlay Studio and work more efficiently.
 
-* link:Menu-Reference[Menu Reference]
-* link:Toolbar-Reference[Toolbar Reference]
-* link:Settings[Settings]
+* link:Settings-Preferences[Settings & Preferences]
 * link:Keyboard-Shortcuts[Keyboard Shortcuts]
-* link:Supported-File-Formats[Supported File Formats]
-* link:Project-Structure[Project Structure]
 
 === 🛠 Troubleshooting
 
-Need help solving a problem?
+Find solutions to common application and project issues.
 
-* link:Installation-Issues[Installation Issues]
-* link:Build-Errors[Build Errors]
-* link:Asset-Problems[Asset Problems]
-* link:Update-Issues[Update Issues]
-* link:Performance-Issues[Performance Issues]
+* link:Troubleshooting[Troubleshooting]
 
-=== ❓ FAQ
+=== 📋 Best Practices
 
-Find answers to frequently asked questions.
+Learn recommended workflows for project organization, naming, backups, metadata, and performance testing.
 
-* link:Frequently-Asked-Questions[Frequently Asked Questions]
+* link:Best-Practices[Best Practices]
 
 === ❤️ Support
 
-Need assistance or want to contribute?
+Find information about reporting issues, requesting features, and checking version information.
 
-* link:Report-a-Bug[Report a Bug]
-* link:Feature-Requests[Feature Requests]
+* link:Support[Support]
 
-== Quick Workflow
+== Core Concepts
+
+EduPlay Studio is built around several core concepts.
+
+[cols="1,3",options="header"]
+|===
+|Concept |Description
+
+|Workspace
+|The entire application area.
+
+|Scene Editor
+|The editing tool used for editing scenes.
+
+|Canvas
+|The design surface inside the Scene Editor where objects are placed and arranged.
+
+|Project Explorer
+|The project tree containing scenes and assets.
+
+|Asset Library
+|The area used to import, organize, manage, and preview project assets.
+
+|Behaviors & Events
+|The visual system used to create triggers, conditions, actions, sequences, delays, and branching logic.
+|===
+
+NOTE: *Workspace*, *Scene Editor*, and *Canvas* refer to different parts of the application and should not be used interchangeably.
+
+== Typical Workflow
+
+A typical EduPlay Studio workflow is:
 
 [source,text]
 ----
-Create Project
-      │
-      ▼
-Import Assets
-      │
-      ▼
-Design Scene
-      │
-      ▼
-Add Behaviors
-      │
-      ▼
-Preview
-      │
-      ▼
+Install & Configure
+        │
+        ▼
+Create or Open Project
+        │
+        ▼
+Manage Project
+        │
+        ▼
+Create and Edit Scenes
+        │
+        ▼
+Add and Organize Assets
+        │
+        ▼
+Configure Behaviors & Events
+        │
+        ▼
+Preview and Test
+        │
+        ▼
 Publish
 ----
 
-== Features
+== Project Structure
 
-* Visual drag-and-drop editor
-* Educational game templates
-* Asset management
-* Interactive behaviors and events
-* Live preview
-* HTML5 and PowerPoint publishing
-* Modern project management
-* Automatic updates
+EduPlay Studio projects use a structured folder layout.
+
+[cols="1,3",options="header"]
+|===
+|File / Folder |Description
+
+|`project.json`
+|Project metadata, version, and publish settings.
+
+|`scenes/`
+|Scene definition files.
+
+|`assets/`
+|Images, audio, video, and data resources.
+
+|`build/`
+|Exported output files.
+|===
+
+WARNING: Always preserve the complete project folder structure. Moving only part of a project can break asset links.
+
+== Publishing
+
+EduPlay Studio provides multiple publishing targets.
+
+[cols="1,3",options="header"]
+|===
+|Target |Output
+
+|HTML5
+|`index.html` and `assets/` for web hosting.
+
+|Windows
+|`Setup.exe` installer.
+
+|PowerPoint add-in
+|Packaged content for supported add-ins.
+|===
+
+Two build profiles are available:
+
+* *Development* — source maps, debug output, and unminified assets.
+* *Production* — optimized and minified output for release.
+
+NOTE: Development builds produce larger output files and are intended for testing.
 
 == System Requirements
 
-[cols="1,3"]
+[cols="1,3",options="header"]
 |===
-|Operating System |Windows 10 or later
-|Processor |64-bit CPU
-|Memory |4 GB RAM minimum (8 GB recommended)
-|Storage |500 MB available space
-|Display |1280 × 720 or higher
-|===
+|Component |Requirement
 
-== Latest Release
+|Operating System
+|Windows 10 or later (64-bit) recommended.
 
-[cols="1,2"]
-|===
-|Version |1.0.0
-|Release Type |Stable
-|License |PolyForm Noncommercial
-|Platform |Windows
+|Memory
+|Minimum 4 GB RAM; 8 GB or more recommended for complex projects.
+
+|Storage
+|At least 2 GB free disk space, with additional space required for media and project files.
+
+|Graphics
+|DirectX-compatible graphics recommended for smoother preview performance.
 |===
 
-TIP: New to EduPlay Studio? Start with link:Introduction[Introduction] before creating your first project.
+== Quick Reference
 
-== License
+[cols="1,2",options="header"]
+|===
+|Action |Shortcut
 
-EduPlay Studio is distributed under the PolyForm Noncommercial License.
+|Save |`Ctrl+S`
+|Undo |`Ctrl+Z`
+|Redo |`Ctrl+Y`
+|Duplicate |`Ctrl+D`
+|Delete |`Delete`
+|Toggle Preview |`Space`
+|Start Preview |`F5`
+|Build |`Ctrl+Shift+B`
+|===
 
-See the LICENSE file included with the software for complete licensing information.
+TIP: Customize keybindings in `Settings → Keybindings` to match your preferred workflow.
+
+== Need Help?
+
+If you encounter a problem:
+
+. Check the link:Troubleshooting[Troubleshooting] section.
+. Open logs from `Settings → Help → Open Logs`.
+. Verify the project folder structure.
+. Check the build console for errors.
+. Attach logs, reproduction steps, and screenshots when reporting an issue.
+
+For support information, see link:Support[Support].
+
+== Next Step
+
+New to EduPlay Studio?
+
+Start with link:Overview[Overview] to learn about EduPlay Studio, its purpose, core features, and system requirements.
+
+If you are ready to install the application, continue with link:Installation-Setup[Installation & Setup].
