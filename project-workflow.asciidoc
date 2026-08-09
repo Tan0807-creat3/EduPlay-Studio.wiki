@@ -1,0 +1,31 @@
+= Project Workflow
+
+EduPlay Studio follows a simple project-based workflow for creating and delivering interactive learning experiences.
+
+`Create → Author → Configure → Preview → Export → Publish`
+
+== 1. Create
+
+Start by creating a new project with a name, description, and game type.
+
+== 2. Author
+
+Build your project by adding questions or importing them from supported files.
+
+== 3. Configure
+
+Set the game's style, difficulty, time limits, and other available options.
+
+== 4. Preview
+
+Preview the project to check your questions and game experience before sharing it.
+
+== 5. Export
+
+Export the finished project as a self-contained HTML file for offline use, browser playback, classroom presentation, or PowerPoint integration.
+
+== 6. Publish
+
+When web sharing is needed, use *Export Web* to publish the project through Firebase and receive a shareable link.
+
+The exact workflow can vary depending on how you plan to use the project, but each stage builds on the previous one.
