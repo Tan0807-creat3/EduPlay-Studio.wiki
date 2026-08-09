@@ -1,0 +1,26 @@
+= Editor
+
+The Editor is the main workspace for building and configuring a selected EduPlay Studio project.
+
+From the Editor, you can work with your questions, configure the game, manage project settings, preview your project, and prepare it for export.
+
+== Editor Layout
+
+The Editor is organized into three main areas:
+
+* *Left Side* — question list, import controls, and game configuration.
+* *Center* — question editing fields, answer options, and project settings.
+* *Header Toolbar* — project navigation, save, preview, and export actions.
+
+== Editor Workflow
+
+A typical editing session involves:
+
+. Select or import your questions.
+. Edit the question content and options.
+. Configure the game's settings.
+. Save your changes.
+. Preview the project.
+. Export or publish the finished project.
+
+The Editor keeps the different parts of a project together, making it the central workspace for creating an interactive learning experience.
