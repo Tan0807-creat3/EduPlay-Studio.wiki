@@ -1,0 +1,38 @@
+= Editor Overview
+
+The Editor is the main workspace for creating and configuring an EduPlay Studio project.
+
+It brings the essential authoring tools together in a single workspace, including question editing, question import, game configuration, project settings, preview, and export.
+
+== Editor Layout
+
+The Editor is divided into three main areas:
+
+* *Left Side* — question list, import controls, and game configuration.
+* *Center* — question editor fields, answer options, and project settings.
+* *Header Toolbar* — navigation, save, preview, and export actions.
+
+== Questions
+
+The question area allows you to add, edit, and remove questions within the current project.
+
+Questions can also be imported from supported file formats. Imported content must follow EduPlay Studio's required question format.
+
+A sample DOCX template is available from the *? (Help)* button next to the settings area. Use *Download Sample DOCX* to get the template and use it as a reference when preparing questions for import.
+
+== Game Configuration
+
+The game configuration area allows you to select the active game style and adjust available options such as difficulty and time limits.
+
+The available settings depend on the selected game type.
+
+== Project Controls
+
+The Editor toolbar provides quick access to common project actions:
+
+* Save changes.
+* Preview the current project.
+* Export the project.
+* Return to the previous screen.
+
+The Editor is the central workspace where the different parts of an EduPlay Studio project come together before it is previewed, exported, or published.
