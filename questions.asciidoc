@@ -8,9 +8,9 @@ The *Questions* section of the Editor provides the tools needed to build and man
 
 EduPlay Studio provides three main ways to work with questions:
 
-- [Add Questions](add-questions) — create new questions directly in the Editor.
-- [Edit Questions](edit-questions) — modify questions that already exist in the project.
-- [Import Questions](import-questions) — add questions from supported external files.
+- https://github.com/Tan0807-creat3/EduPlay-Studio/wiki/add-questions[Add Questions] — create new questions directly in the Editor.
+- https://github.com/Tan0807-creat3/EduPlay-Studio/wiki/edit-questions[Edit Questions] — modify questions that already exist in the project.
+- https://github.com/Tan0807-creat3/EduPlay-Studio/wiki/import-questions[Import Questions] — add questions from supported external files.
 
 These tools allow you to build a complete question set while keeping the questions connected to the current project and its selected game type.
 
