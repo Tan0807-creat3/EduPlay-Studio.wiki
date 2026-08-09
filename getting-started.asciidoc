@@ -1,0 +1,169 @@
+= Getting Started
+
+Welcome to EduPlay Studio.
+
+EduPlay Studio is designed to make it easy to create interactive educational games from start to finish. You can create a project, add questions, configure the game, preview your work, and export or publish the finished project.
+
+This guide walks you through the basic workflow for getting started.
+
+== 🚀 Your First Project
+
+The easiest way to learn EduPlay Studio is to create a project and explore the editor.
+
+=== 1. Open EduPlay Studio
+
+Launch EduPlay Studio to open the Home screen.
+
+From the Home screen, you can:
+
+* Create a new learning project.
+* Browse existing projects.
+* Play or preview your current project.
+
+=== 2. Create a New Project
+
+Select *Create New* to start a project.
+
+You will be asked to provide:
+
+* A project name.
+* A project description.
+* A game type.
+
+EduPlay Studio currently supports:
+
+* *Classic Quiz*
+* *Millionaire-Style Quiz*
+* *Fishing-Style Quiz*
+
+Choose the game type that best matches the learning experience you want to create.
+
+=== 3. Save Your Project
+
+After entering the project information, save the new project.
+
+EduPlay Studio stores projects in the user projects directory and uses the `.eduplay` format for project data.
+
+Once the project has been created, you can begin adding questions and configuring the game.
+
+== 📝 Add Questions
+
+Open the project editor and start building your question set.
+
+You can:
+
+* Add new questions.
+* Edit existing questions.
+* Remove questions.
+* Import questions from supported files.
+
+Supported import formats include:
+
+* TXT
+* DOCX
+* DOC
+* PDF
+* XLSX
+
+Imported questions are filtered according to the selected project type.
+
+== ⚙️ Configure the Game
+
+After adding your questions, configure how the game should behave.
+
+Depending on the selected game type, you can configure options such as:
+
+* Game style.
+* Difficulty.
+* Time limits.
+* Game-specific settings.
+
+The project keeps its questions, game configuration, metadata, and media references together.
+
+== 👀 Preview Your Project
+
+Before exporting or publishing, preview your project to make sure everything works as expected.
+
+Use *Preview* from the editor toolbar to open the current project.
+
+For a quick check of an individual question, you can also use *Quick Preview*.
+
+Previewing your project is useful for checking questions, game behavior, and the overall learning experience before sharing it with others.
+
+== 📤 Export Your Project
+
+Once your project is ready, you can export it for use outside EduPlay Studio.
+
+=== Export HTML
+
+*Export HTML* creates a self-contained HTML file.
+
+The exported file can be used for:
+
+* Offline playback.
+* Browser preview.
+* Classroom presentation.
+* PowerPoint integration through the EduPlay PPT add-in.
+
+=== Export Web
+
+Use *Export Web* when you want to publish the project through Firebase.
+
+The published project receives a shareable web link that can be distributed to others.
+
+== 🎓 Choose an Export Mode
+
+EduPlay Studio provides two modes for different learning situations.
+
+* *Teaching* — for guided classroom delivery, feedback, retries, and clearer explanations.
+* *Student* — for independent practice with one-attempt assessment behavior.
+
+Choose the appropriate mode in the editor settings before exporting or publishing.
+
+== 📊 Use Your Project in PowerPoint
+
+If the EduPlay PowerPoint add-in is installed, exported HTML projects can be imported into PowerPoint.
+
+The add-in provides an EduPlay button or tab inside PowerPoint, allowing interactive projects to become part of a classroom presentation.
+
+The same HTML package can also be used separately for student practice.
+
+== 🤖 Set Up AI Assistance
+
+EduPlay Studio supports Groq-compatible AI services for content assistance.
+
+The application also provides ready-made AI agents. If you prefer, you can configure the AI service yourself through:
+
+`Settings → AI Server`
+
+You can verify the connection using the built-in AI test button.
+
+For advanced configuration, EduPlay Studio supports environment variables such as:
+
+* `GROQ_API_KEY`
+* `EDUPLAY_GROQ_API_KEY`
+* `GROQ_MODEL`
+* `EDUPLAY_AI_SERVER_URL`
+
+== 🗂️ Managing Your Projects
+
+After creating projects, use *Browse Projects* from the Home screen to manage them.
+
+You can:
+
+* Open projects.
+* Rename projects.
+* Duplicate projects.
+* Delete projects.
+
+Keep the complete project folder structure when copying or backing up a project.
+
+== 🔄 The EduPlay Workflow
+
+A typical EduPlay Studio workflow looks like this:
+
+`Create → Add Questions → Configure → Preview → Export → Publish → Teach`
+
+You can stop at any stage depending on how you intend to use the project.
+
+For example, an offline classroom presentation may only require an HTML export, while online sharing can use *Export Web* to publish the project through Firebase.
