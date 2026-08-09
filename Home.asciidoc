@@ -4,102 +4,167 @@
 
 EduPlay Studio is a Windows desktop application for authoring interactive educational quiz and learning game projects.
 
-It is centered around project-based question editing, game configuration, preview, export, and optional web publishing.
+It is centered around project-based question editors, game configuration, preview, export, and optional web publishing.
 
 == Welcome
 
-Welcome to the EduPlay Studio Wiki.
+Welcome to the official EduPlay Studio Wiki.
 
-This documentation covers the core workflow of creating and managing educational projects, from creating your first project to editing questions, configuring games, previewing, exporting, and publishing your work.
-
-== Getting Started
-
-New to EduPlay Studio?
-
-Start with:
-
-* link:Getting-Started[Getting Started]
-
-From there, you can learn how to create a project, choose a game type, add questions, and test your project.
+This documentation provides a practical guide to the complete EduPlay Studio workflow, from creating your first learning project to editing questions, configuring game settings, previewing projects, exporting content, and publishing projects to the web.
 
 == Core Workflow
 
-The typical EduPlay Studio workflow is:
+EduPlay Studio follows a simple project-based workflow:
 
 [source,text]
 ----
-Create Project
-      │
-      ▼
-Choose Game Type
-      │
-      ▼
+Create a Project
+       │
+       ▼
+Choose a Game Type
+       │
+       ▼
 Add Questions
-      │
-      ▼
-Configure Game
-      │
-      ▼
-Preview
-      │
-      ▼
+       │
+       ▼
+Configure the Game
+       │
+       ▼
+Preview the Project
+       │
+       ▼
 Export or Publish
 ----
 
-Projects are created with a name, description, and game type, then stored in the user projects directory using a `.eduplay` metadata file. :contentReference[oaicite:1]{index=1}
+Projects are created with a name, description, and game type.
 
-== Game Types
+They are stored in the user projects directory and use a `.eduplay` metadata file.
 
-When creating a new project, you can choose from the supported game types:
+== Documentation
+
+The Wiki is organized around the main EduPlay Studio workflow.
+
+=== 🚀 Getting Started
+
+Learn how to create and manage your first project.
+
+* link:Getting-Started[Getting Started]
+* link:Editor-Overview[Editor Overview]
+* link:Previewing-Projects[Previewing Projects]
+
+=== 📦 Export and Publishing
+
+Learn how to generate local HTML output and publish projects to the web.
+
+* link:Export-Options[Export Options]
+* link:Publishing-and-Export[Publishing and Export]
+
+=== 🤖 AI and Integrations
+
+Configure AI assistance and PowerPoint integration.
+
+* link:AI-Server-Settings[AI Server Settings]
+* link:PowerPoint-Integration[PowerPoint Integration]
+
+=== 🛠 Development
+
+Information for users working with EduPlay Studio from source.
+
+* link:Running-from-Source[Running from Source]
+
+=== 📝 Notes
+
+Important information about project files and backups.
+
+* link:Notes[Notes]
+
+== Supported Game Types
+
+When creating a new learning project, EduPlay Studio provides three game types:
 
 [cols="1,3",options="header"]
 |===
 |Game Type |Description
 
 |Classic quiz
-|A standard quiz-based learning game.
+|A classic quiz-based learning experience.
 
 |Millionaire-style quiz
-|A quiz experience based on the familiar millionaire-style format.
+|A quiz experience based on the millionaire-style format.
 
 |Fishing-style quiz
-|A quiz experience using a fishing-style game format.
+|A quiz experience based on a fishing-style format.
 |===
 
-These options are available when creating a new project. :contentReference[oaicite:2]{index=2}
+The game type is selected when creating a new project and affects the questions imported into the project.
 
-== Editor
+== The Editor
 
 The Editor is the main authoring environment for a selected project.
 
-It provides:
+It is organized into three primary areas:
 
-* Question list and question management
-* Question import controls
-* Game configuration
-* Question editing fields
-* Project settings
-* Preview
-* Web export
-* HTML export
+[cols="1,3",options="header"]
+|===
+|Area |Purpose
 
-Question imports support formats including:
+|Left side
+|Question list, import controls, and game configuration.
 
-* TXT
-* DOCX
-* DOC
-* PDF
-* XLSX
+|Center
+|Question editor fields, options, and project settings.
 
-Imported questions are filtered to match the current project type. :contentReference[oaicite:3]{index=3}
+|Header toolbar
+|Back, save, preview, web export, and HTML export.
+|===
+
+The Editor allows you to:
+
+* Add, edit, and remove questions.
+* Import questions from supported files.
+* Configure the active game style and difficulty.
+* Configure time limits and game-specific options.
+* Preview the current project.
+* Export the project.
+* Publish the project through Firebase.
+
+== Question Import
+
+EduPlay Studio supports importing questions from several file formats:
+
+[cols="1,2",options="header"]
+|===
+|Format |Supported
+
+|TXT
+|Yes
+
+|DOCX
+|Yes
+
+|DOC
+|Yes
+
+|PDF
+|Yes
+
+|XLSX
+|Yes
+|===
+
+Imported questions are filtered to match the current project type.
 
 == Preview
 
-Use `Preview` from the editor toolbar to test the current project.
+Use `Preview` from the Editor toolbar to test the current project.
 
-EduPlay Studio uses a local preview mode when `pywebview` is available. If preview support is unavailable, you can export the project as HTML and open it in a browser.
+EduPlay Studio provides:
 
-A quick preview mode is also available for checking individual questions. :contentReference[oaicite:4]{index=4}
+* Local preview through `pywebview` when available.
+* HTML export as a fallback when preview support is unavailable.
+* Quick preview for fast single-question checks.
+
+NOTE: If local preview support is unavailable, export the project as HTML and open the generated file in a browser.
 
 == Export and Publishing
 
@@ -110,30 +175,40 @@ EduPlay Studio provides two main output workflows.
 |Option |Purpose
 
 |Export HTML
-|Creates a self-contained HTML file for local playback, browser preview, or PowerPoint import.
+|Generates a self-contained HTML file for local playback, browser preview, or PowerPoint import.
 
 |Export Web
 |Publishes the current project through Firebase and returns a shareable web link.
 |===
 
-The Home screen's `Quick Publish` action performs an HTML export. It does not publish directly to Firebase.
+The Home screen also provides `Quick Publish`.
 
-For Firebase web publishing, open a project and use `Export Web` from the editor toolbar. :contentReference[oaicite:5]{index=5}
+IMPORTANT: `Quick Publish` performs an HTML export. It does not perform Firebase web publishing.
+
+For direct Firebase publishing, open the project and use `Export Web` from the Editor toolbar.
 
 == Export Modes
 
-EduPlay Studio provides two export modes:
+EduPlay Studio supports two export modes:
 
-* `Teaching` — intended for guided classroom delivery, feedback, retries, and clearer explanations.
-* `Student` — intended for independent student practice with one-attempt assessment behavior.
+[cols="1,3",options="header"]
+|===
+|Mode |Purpose
 
-Choose the appropriate mode in the editor settings before exporting or publishing. :contentReference[oaicite:6]{index=6} :contentReference[oaicite:7]{index=7}
+|`Teaching`
+|Designed for guided classroom delivery, guided feedback, retries, and clearer explanations.
+
+|`Student`
+|Designed for independent student practice with one-attempt assessment behavior.
+|===
+
+Choose the appropriate mode in the Editor settings before exporting HTML or publishing.
 
 == AI Assistance
 
 EduPlay Studio supports Groq-compatible AI services for content assistance.
 
-AI settings are available under:
+AI configuration is available at:
 
 [source,text]
 ----
@@ -142,12 +217,24 @@ Settings → AI Server
 
 Supported environment variables include:
 
-* `GROQ_API_KEY`
-* `EDUPLAY_GROQ_API_KEY`
-* `GROQ_MODEL`
-* `EDUPLAY_AI_SERVER_URL`
+[cols="1,3",options="header"]
+|===
+|Variable |Purpose
 
-Use the built-in AI test button to verify server connectivity. :contentReference[oaicite:8]{index=8}
+|`GROQ_API_KEY`
+|Groq API authentication key.
+
+|`EDUPLAY_GROQ_API_KEY`
+|Alternative EduPlay Groq API key.
+
+|`GROQ_MODEL`
+|Optional model configuration.
+
+|`EDUPLAY_AI_SERVER_URL`
+|Optional AI server URL.
+|===
+
+Use the built-in AI test button to verify server connectivity.
 
 == PowerPoint Integration
 
@@ -160,62 +247,76 @@ The VSTO add-in can be installed or repaired from:
 Settings → Add-in
 ----
 
-After installation, an EduPlay button or tab appears in PowerPoint.
+After installation:
 
-Exported HTML projects can then be imported into PowerPoint using the EduPlay PPT add-in. :contentReference[oaicite:9]{index=9}
+. An EduPlay button or tab appears in PowerPoint.
+. Export your project as HTML.
+. Use the EduPlay PPT add-in to import the HTML output into slides.
+
+This workflow allows teachers to present lessons through PowerPoint while students can later use the same HTML package for practice.
 
 == Project Files
 
-EduPlay Studio projects use a `.eduplay` metadata file.
+Projects are stored in the user projects directory and use a `.eduplay` metadata file.
 
-The file contains:
+The `.eduplay` file contains:
 
 * Project metadata
 * Questions
 * Game configuration
 * Media references
 
-When copying or backing up a project, preserve the complete project folder structure. :contentReference[oaicite:10]{index=10}
+IMPORTANT: Preserve the complete project folder structure when copying or backing up projects.
 
-== Quick Navigation
+== Running from Source
 
-[cols="1,2",options="header"]
+Running EduPlay Studio from source is intended for development and is not the installation method for end users.
+
+For end-user installation, use the official release.
+
+The source workflow uses:
+
+[source,powershell]
+----
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+python eduplay_studio\app.py
+----
+
+== Quick Reference
+
+[cols="1,3",options="header"]
 |===
-|Topic |Documentation
+|Action |Location
 
-|Creating a project
-|link:Getting-Started[Getting Started]
+|Create a project
+|Home → `Create New`
 
-|Editing questions
-|Editor → Question Editing
+|Browse projects
+|Home → `Browse Projects`
 
-|Game configuration
-|Editor → Game Configuration
+|Play or preview
+|Home → `Play` or Editor → `Preview`
 
-|Preview
-|link:Previewing-Projects[Previewing Projects]
+|Save project
+|Editor toolbar → `Save`
 
-|HTML export
-|link:Export-HTML[Export HTML]
+|Export HTML
+|Editor toolbar → `Export HTML`
 
-|Web publishing
-|link:Publishing-and-Export[Publishing and Export]
+|Publish to web
+|Editor toolbar → `Export Web`
 
-|AI configuration
-|link:AI-Server-Settings[AI Server Settings]
+|Configure AI
+|`Settings → AI Server`
 
-|PowerPoint
-|link:PowerPoint-Integration[PowerPoint Integration]
+|Configure PowerPoint add-in
+|`Settings → Add-in`
 |===
-
-== Need Help?
-
-If you encounter an issue, first check the relevant documentation section and verify your project files and configuration.
-
-For development or source-based setup, see the project's official release and source documentation.
 
 == Next Step
 
 If you are new to EduPlay Studio, continue with link:Getting-Started[Getting Started].
 
-If you already have a project, open it from `Browse Projects` and continue working in the Editor.
+If you already have a project, use `Browse Projects` to open it and continue working in the Editor.
