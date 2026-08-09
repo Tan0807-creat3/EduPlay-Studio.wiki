@@ -1,5 +1,5 @@
 * *✦ EDUPLAY STUDIO*
-** link:home
+** link:home[⌂ Home]
 ** link:about[About EduPlay Studio]
 ** link:features[Features]
 
