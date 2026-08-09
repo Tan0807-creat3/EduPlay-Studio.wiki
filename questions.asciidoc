@@ -1,0 +1,27 @@
+= Questions
+
+Questions are the core content of an EduPlay Studio learning project.
+
+The *Questions* section of the Editor provides the tools needed to build and manage the question set for the current project.
+
+== Question Management
+
+EduPlay Studio provides three main ways to work with questions:
+
+* xref:add-questions — create new questions directly in the Editor.
+* xref:edit-questions — modify questions that already exist in the project.
+* xref:import-questions — add questions from supported external files.
+
+These tools allow you to build a complete question set while keeping the questions connected to the current project and its selected game type.
+
+== Question Format
+
+When importing questions, the source file must follow the format required by EduPlay Studio.
+
+A sample DOCX template is available from the *? (Help)* button next to the settings area. Select *Download Sample DOCX* to obtain the template and use it as a reference when preparing questions for import.
+
+For detailed instructions, see:
+
+* xref:add-questions
+* xref:edit-questions
+* xref:import-questions
