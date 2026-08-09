@@ -1,0 +1,19 @@
+= Add Questions
+
+Adding questions is one of the main ways to build the question set of an EduPlay Studio project.
+
+== Add a Question
+
+Open the *Questions* section of the Editor and select the option to add a new question.
+
+Enter the question content and configure the available answer options according to the selected game type.
+
+After completing the question, save it to add it to the current project.
+
+== Build Your Question Set
+
+Repeat the process to add as many questions as needed for your project.
+
+Added questions become part of the current `.eduplay` project and can be edited or removed later.
+
+To add multiple questions from an external file, see *Import Questions*.
