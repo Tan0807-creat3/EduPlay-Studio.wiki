@@ -1,0 +1,146 @@
+= Features
+
+EduPlay Studio brings project authoring, interactive game creation, preview, export, publishing, AI assistance, and PowerPoint integration into one Windows desktop application.
+
+== 🎮 Interactive Learning Games
+
+Create interactive educational projects using different game experiences:
+
+* *Classic Quiz* — a straightforward quiz experience.
+* *Millionaire-Style Quiz* — a game format inspired by the familiar millionaire-style quiz.
+* *Fishing-Style Quiz* — a game experience built around a fishing-style interaction.
+
+Each project can be configured with its own game style, difficulty, time limits, and game-specific options.
+
+== 📝 Question Authoring
+
+Build question sets directly inside the project editor.
+
+* Add, edit, and remove questions.
+* Organize questions within the project.
+* Import questions from supported files.
+* Automatically filter imported questions to match the current project type.
+
+Supported question import formats include:
+
+* TXT
+* DOCX
+* DOC
+* PDF
+* XLSX
+
+== ⚙️ Game Configuration
+
+Configure how a project behaves before presenting it.
+
+* Select the active game style.
+* Configure difficulty.
+* Set time limits.
+* Adjust game-specific options.
+* Keep project data together in the `.eduplay` project file.
+
+== 👀 Project Preview
+
+Test projects before exporting or publishing them.
+
+* Preview the current project directly from the editor.
+* Use Quick Preview for fast single-question checks.
+
+== 📄 Self-Contained HTML Export
+
+Export a project as a self-contained HTML file.
+
+HTML exports are designed for:
+
+* Offline playback.
+* Browser preview.
+* Classroom presentation.
+* Importing interactive projects into PowerPoint through the EduPlay PPT add-in.
+
+This makes it possible to prepare a project once and use the resulting HTML package in different environments.
+
+== 🌐 Web Publishing
+
+Publish projects directly from EduPlay Studio through Firebase.
+
+The *Export Web* action:
+
+. Publishes the current project through Firebase.
+. Creates a web-hosted version of the project.
+. Returns a shareable link.
+
+This provides a convenient way to share an interactive project through the web.
+
+== 🎓 Teaching & Student Modes
+
+EduPlay Studio supports two export modes for different learning situations.
+
+=== Teaching Mode
+
+Designed for guided classroom delivery.
+
+It supports a workflow focused on:
+
+* Live instruction.
+* Guided feedback.
+* Retries.
+* Clearer explanations.
+
+=== Student Mode
+
+Designed for independent student practice.
+
+It uses one-attempt assessment behavior for a more assessment-oriented experience.
+
+== 📊 PowerPoint Integration
+
+EduPlay Studio includes optional PowerPoint add-in support on Windows.
+
+With the EduPlay PowerPoint add-in, users can:
+
+* Install or repair the VSTO add-in from the application settings.
+* Access an EduPlay button or tab inside PowerPoint.
+* Import exported HTML projects into PowerPoint slides.
+* Present interactive learning content as part of a lesson.
+
+The same exported HTML package can also be used independently for student practice.
+
+== 🤖 AI Content Assistance
+
+EduPlay Studio supports Groq-compatible AI services for content assistance.
+
+We provide ready-made AI agents, but we also support you in setting them up yourself if you wish.
+
+AI configuration is available through:
+
+`Settings → AI Server`
+
+Supported configuration includes:
+
+* `GROQ_API_KEY`
+* `EDUPLAY_GROQ_API_KEY`
+* `GROQ_MODEL`
+* `EDUPLAY_AI_SERVER_URL`
+
+An integrated AI test button is available to verify server connectivity.
+
+== 🗂️ Project-Based Workflow
+
+EduPlay Studio organizes work around projects rather than isolated question files.
+
+A project can contain:
+
+* Project metadata.
+* Questions.
+* Game configuration.
+* Media references.
+
+Projects use the `.eduplay` format and are stored in the user's projects directory.
+
+== 🔄 Complete Authoring Workflow
+
+EduPlay Studio brings the main stages of interactive learning content creation together:
+
+`Create → Author → Configure → Preview → Export → Publish → Teach`
+
+This project-based workflow allows educators to move from creating questions to delivering an interactive learning experience without leaving the application.
