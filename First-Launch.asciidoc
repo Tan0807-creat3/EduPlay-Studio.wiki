@@ -1,136 +1,110 @@
 = First Launch
 :toc:
 :toclevels: 2
-:icons: font
 
-This chapter introduces the first-time experience of EduPlay Studio. You'll learn about the Welcome Screen, the main workspace, and the essential steps before creating your first project.
+The first launch is the initial setup stage after installing EduPlay Studio.
 
-== Launching EduPlay Studio
+The first-run wizard allows you to configure the application before you begin creating or opening projects.
 
-After installation, you can start EduPlay Studio from:
+== Starting EduPlay Studio
 
-* Windows Start Menu
-* Desktop shortcut
-* Installation directory
+After installation, launch EduPlay Studio from the Start Menu, desktop shortcut, or the installed application.
 
-During startup, the application initializes its components, loads user preferences, and prepares the workspace.
+On the first launch, EduPlay Studio opens the first-run wizard.
 
-NOTE: The first launch may take slightly longer than usual while the application completes its initial setup.
+The wizard guides you through the initial application settings.
 
-== Welcome Screen
+== First-Run Wizard
 
-The Welcome Screen is displayed when EduPlay Studio starts. It provides quick access to common tasks.
-
-Available options include:
-
-* Create a New Project
-* Open an Existing Project
-* Open Recent Projects
-* Check for Updates
-* View Documentation
-* Exit the Application
-
-TIP: You can disable the Welcome Screen from the application settings if you prefer to open directly into the editor.
-
-== Main Workspace
-
-After opening or creating a project, the main workspace appears.
-
-The workspace consists of several areas designed to improve your workflow.
+The first-run wizard provides the following configuration options:
 
 [cols="1,3",options="header"]
 |===
-|Component |Description
+|Setting |Description
 
-|Menu Bar
-|Provides access to every command available in the application.
+|UI Language
+|Select the language used by the EduPlay Studio interface.
 
-|Toolbar
-|Offers quick access to frequently used tools and actions.
+|Default Project Folder
+|Choose the default location where your projects will be stored.
 
-|Project Explorer
-|Displays the project's structure, including scenes, assets, and resources.
+|Auto-save
+|Configure automatic saving preferences.
 
-|Scene Editor
-|The primary workspace where interactive scenes are created and edited.
-
-|Properties Panel
-|Displays editable properties for the currently selected object.
-
-|Status Bar
-|Shows application status, notifications, and useful information.
+|Update Settings
+|Configure how application updates are handled.
 |===
 
-== Configuring the Workspace
+TIP: Choose a dedicated folder for your projects to keep your work organized and easier to back up.
 
-Before starting your first project, you may want to personalize the application.
+== UI Language
 
-Recommended settings include:
+The UI Language option determines the language used throughout the EduPlay Studio interface.
 
-* Language
-* Theme
-* Auto Save
-* Default Project Location
-* Update Preferences
+Select your preferred language and continue to the next step.
 
-These settings can be modified at any time.
+== Default Project Folder
 
-TIP: Enable Auto Save to reduce the risk of losing unsaved work.
+The Default Project Folder determines where new projects are stored by default.
 
-== Creating Your First Project
+Choose a location that is:
 
-To create a project:
+* Easy to access.
+* Suitable for storing multiple projects.
+* Included in your normal backup routine.
 
-. Click *New Project*.
-. Enter a project name.
-. Select a project location.
-. Choose a template or create a blank project.
-. Click *Create*.
+NOTE: Keep the complete project folder structure intact when moving or backing up projects.
 
-EduPlay Studio automatically generates the required project structure.
+== Auto-save Preferences
+
+Auto-save can be configured during the first launch.
+
+Automatic saving periodically saves changes to help reduce the risk of losing recent work.
+
+You can also configure Auto-save later from the application settings.
+
+== Update Settings
+
+The first-run wizard also provides update settings.
+
+Configure these options according to your preferred update workflow.
+
+For managed environments, administrators may configure deployment and update procedures separately.
+
+== Finishing the Setup
+
+After configuring the first-run options, complete the wizard.
+
+EduPlay Studio is then ready for normal use.
+
+From this point, you can:
+
+* Create a new project.
+* Open an existing project.
+
+== Creating a Project
+
+To begin a new project:
+
+. Open EduPlay Studio.
+. Select `Create New`.
+. Enter the project name.
+. Enter the project description.
+. Choose a game type.
+. Save the project.
+
+Supported game types include:
+
+* Classic quiz
+* Millionaire-style quiz
+* Fishing-style quiz
 
 == Opening an Existing Project
 
-To continue working on a previous project:
+If you already have a project, use `Browse Projects` to locate and open it.
 
-. Click *Open Project*.
-. Browse to the project directory.
-. Select the project file.
-. Click *Open*.
-
-Recently opened projects are also available from the Welcome Screen.
-
-== Basic Navigation
-
-The editor supports intuitive navigation.
-
-Common actions include:
-
-* Selecting objects
-* Moving objects
-* Zooming the canvas
-* Panning the workspace
-* Switching between panels
-* Editing object properties
-
-Learning these basic interactions will make designing projects faster and more efficient.
-
-== Before You Continue
-
-Before moving to the next chapter, ensure that you can:
-
-* Launch EduPlay Studio successfully.
-* Create a new project.
-* Open an existing project.
-* Navigate the workspace.
-* Locate the Scene Editor.
-* Locate the Project Explorer.
-* Save your project.
-
-If you encounter any problems, see link:Installation-Issues[Installation Issues].
+Existing projects can also be managed from the project browser.
 
 == Next Step
 
-You are now familiar with the EduPlay Studio interface and ready to begin building your first project.
-
-Continue with link:Your-First-Project[Your First Project] to create your first educational game.
+After completing the first-launch setup, continue with link:Getting-Started[Getting Started] to learn the basic EduPlay Studio project workflow.
