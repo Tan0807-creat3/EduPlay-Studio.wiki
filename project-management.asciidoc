@@ -1,0 +1,14 @@
+= Project Management
+
+EduPlay Studio lets you manage your saved projects directly from the *Browse Projects* screen.
+
+== Manage Projects
+
+From *Browse Projects*, you can:
+
+* *Open* a project to continue editing.
+* *Rename* a project to update its name.
+* *Duplicate* a project to create a separate copy.
+* *Delete* a project you no longer need.
+
+Project management makes it easy to keep your learning projects organized and maintain separate versions when needed.
