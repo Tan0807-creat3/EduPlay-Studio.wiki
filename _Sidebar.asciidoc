@@ -1,122 +1,89 @@
-* *EduPlay Studio*
-** xref:index.adoc[🏠 Home]
-** xref:welcome.adoc[Welcome to EduPlay Studio]
-** xref:features.adoc[Features]
-** xref:requirements.adoc[System Requirements]
+* *✦ EDUPLAY STUDIO*
+** link:index.adoc[⌂ Home]
+** link:about.adoc[About EduPlay Studio]
+** link:features.adoc[Features]
 
-* *🚀 Get Started*
-** xref:installation.adoc[Installation]
-** xref:quick-start.adoc[Quick Start]
-** xref:first-project.adoc[Create Your First Project]
-** xref:project-workflow.adoc[Project Workflow]
-** xref:projects.adoc[Managing Projects]
-*** xref:open-project.adoc[Open a Project]
-*** xref:rename-project.adoc[Rename a Project]
-*** xref:duplicate-project.adoc[Duplicate a Project]
-*** xref:delete-project.adoc[Delete a Project]
+* *🚀 GETTING STARTED*
+** link:getting-started.adoc[Getting Started]
+** link:create-project.adoc[Create a Project]
+** link:project-management.adoc[Manage Projects]
+** link:project-workflow.adoc[Project Workflow]
 
-* *📝 Create & Edit*
-** xref:editor-overview.adoc[Editor Overview]
-** xref:questions.adoc[Questions]
-*** xref:create-question.adoc[Create Questions]
-*** xref:edit-question.adoc[Edit Questions]
-*** xref:delete-question.adoc[Delete Questions]
-*** xref:import-questions.adoc[Import Questions]
-** xref:media.adoc[Media Resources]
-** xref:project-settings.adoc[Project Settings]
+* *✎ AUTHORING*
+** link:editor.adoc[Editor]
+*** link:editor-overview.adoc[Editor Overview]
+*** link:questions.adoc[Questions]
+**** link:add-questions.adoc[Add Questions]
+**** link:edit-questions.adoc[Edit Questions]
+**** link:import-questions.adoc[Import Questions]
+*** link:game-configuration.adoc[Game Configuration]
+*** link:media-resources.adoc[Media Resources]
 
-* *🎮 Game Studio*
-** xref:game-types.adoc[Game Types]
-*** xref:classic-quiz.adoc[Classic Quiz]
-*** xref:millionaire-quiz.adoc[Millionaire-Style Quiz]
-*** xref:fishing-quiz.adoc[Fishing-Style Quiz]
-** xref:game-configuration.adoc[Game Configuration]
-** xref:difficulty.adoc[Difficulty]
-** xref:time-limits.adoc[Time Limits]
-** xref:game-options.adoc[Game Options]
+* *🎮 GAME TYPES*
+** link:game-types.adoc[Game Types]
+*** link:classic-quiz.adoc[Classic Quiz]
+*** link:millionaire-quiz.adoc[Millionaire-Style Quiz]
+*** link:fishing-quiz.adoc[Fishing-Style Quiz]
 
-* *👀 Preview & Test*
-** xref:preview.adoc[Preview Projects]
-** xref:quick-preview.adoc[Quick Preview]
-** xref:testing.adoc[Testing Your Project]
-** xref:preview-fallback.adoc[Browser Preview]
+* *▶ PREVIEW*
+** link:preview.adoc[Preview]
+** link:quick-preview.adoc[Quick Preview]
+** link:browser-preview.adoc[Browser Preview]
 
-* *📤 Export & Share*
-** xref:export-overview.adoc[Export Overview]
-** xref:export-html.adoc[Export HTML]
-** xref:export-web.adoc[Export Web]
-** xref:publishing.adoc[Publishing Projects]
-** xref:sharing.adoc[Sharing Projects]
-** xref:export-modes.adoc[Export Modes]
-*** xref:teaching-mode.adoc[Teaching Mode]
-*** xref:student-mode.adoc[Student Mode]
+* *📤 EXPORT & PUBLISH*
+** link:export.adoc[Export & Publishing]
+*** link:export-html.adoc[Export HTML]
+*** link:export-web.adoc[Export Web]
+*** link:export-modes.adoc[Export Modes]
+**** link:teaching-mode.adoc[Teaching Mode]
+**** link:student-mode.adoc[Student Mode]
+** link:sharing.adoc[Sharing Projects]
 
-* *📊 PowerPoint*
-** xref:powerpoint-overview.adoc[PowerPoint Integration]
-** xref:addin.adoc[EduPlay PowerPoint Add-in]
-*** xref:install-addin.adoc[Install Add-in]
-*** xref:repair-addin.adoc[Repair Add-in]
-** xref:import-powerpoint.adoc[Import Projects]
-** xref:classroom-slides.adoc[Classroom Workflow]
+* *▣ POWERPOINT*
+** link:powerpoint.adoc[PowerPoint Integration]
+*** link:addin.adoc[EduPlay Add-in]
+*** link:addin-installation.adoc[Installation]
+*** link:addin-repair.adoc[Repair]
+*** link:powerpoint-workflow.adoc[PowerPoint Workflow]
 
-* *🤖 AI Assistant*
-** xref:ai-overview.adoc[AI Features]
-** xref:ai-server.adoc[AI Server]
-** xref:ai-configuration.adoc[Configuration]
-** xref:ai-models.adoc[AI Models]
-** xref:ai-connectivity.adoc[Connection Test]
-** xref:ai-environment.adoc[Environment Variables]
+* *✦ AI*
+** link:ai.adoc[AI Features]
+*** link:ai-server.adoc[AI Server Settings]
+*** link:ai-configuration.adoc[Configuration]
+*** link:ai-testing.adoc[Connection Testing]
+*** link:ai-environment.adoc[Environment Variables]
 
-* *📚 Teaching & Learning*
-** xref:classroom-use.adoc[Classroom Use]
-** xref:teaching-workflow.adoc[Teaching Workflow]
-** xref:student-workflow.adoc[Student Practice]
-** xref:guided-learning.adoc[Guided Learning]
-** xref:independent-practice.adoc[Independent Practice]
+* *🗂 PROJECTS*
+** link:project-storage.adoc[Project Storage]
+** link:project-format.adoc[.eduplay Project Format]
+** link:backup.adoc[Backup & Restore]
 
-* *🗂️ Projects & Data*
-** xref:project-structure.adoc[Project Structure]
-** xref:project-storage.adoc[Project Storage]
-** xref:eduplay-format.adoc[.eduplay Format]
-** xref:media-storage.adoc[Media References]
-** xref:backup.adoc[Backup & Restore]
-** xref:migration.adoc[Moving Projects]
+* *⚙ SETTINGS*
+** link:settings.adoc[Settings]
+*** link:ai-settings.adoc[AI Settings]
+*** link:addin-settings.adoc[Add-in Settings]
 
-* *⚙️ Configuration*
-** xref:settings.adoc[Settings]
-** xref:ai-settings.adoc[AI Settings]
-** xref:addin-settings.adoc[Add-in Settings]
-** xref:environment-variables.adoc[Environment Variables]
+* *🛠 TROUBLESHOOTING*
+** link:troubleshooting.adoc[Troubleshooting]
+** link:preview-troubleshooting.adoc[Preview Issues]
+** link:export-troubleshooting.adoc[Export Issues]
+** link:ai-troubleshooting.adoc[AI Issues]
+** link:powerpoint-troubleshooting.adoc[PowerPoint Issues]
 
-* *🛠️ Troubleshooting*
-** xref:troubleshooting.adoc[Troubleshooting Guide]
-** xref:project-issues.adoc[Project Issues]
-** xref:editor-issues.adoc[Editor Issues]
-** xref:preview-issues.adoc[Preview Issues]
-** xref:export-issues.adoc[Export Issues]
-** xref:ai-issues.adoc[AI Issues]
-** xref:powerpoint-issues.adoc[PowerPoint Issues]
+* *💻 DEVELOPMENT*
+** link:running-from-source.adoc[Running from Source]
+** link:development.adoc[Development]
+** link:environment.adoc[Environment]
 
-* *💻 Developers*
-** xref:source-code.adoc[Running from Source]
-** xref:development-setup.adoc[Development Setup]
-** xref:project-structure-dev.adoc[Source Structure]
-** xref:dependencies.adoc[Dependencies]
-** xref:environment.adoc[Development Environment]
+* *📖 REFERENCE*
+** link:reference.adoc[Reference]
+** link:faq.adoc[FAQ]
+** link:glossary.adoc[Glossary]
+** link:file-formats.adoc[File Formats]
 
-* *📖 Reference*
-** xref:reference.adoc[Reference]
-** xref:file-formats.adoc[Supported File Formats]
-** xref:import-formats.adoc[Question Import Formats]
-** xref:export-formats.adoc[Export Formats]
-** xref:shortcuts.adoc[Keyboard Shortcuts]
-** xref:glossary.adoc[Glossary]
-** xref:faq.adoc[FAQ]
-
-* *ℹ️ About*
-** xref:release-notes.adoc[Release Notes]
-** xref:changelog.adoc[Changelog]
-** xref:license.adoc[License]
-** xref:privacy.adoc[Privacy]
-** xref:security.adoc[Security]
-** xref:notes.adoc[Notes]
+* *ℹ ABOUT*
+** link:release-notes.adoc[Release Notes]
+** link:changelog.adoc[Changelog]
+** link:license.adoc[License]
+** link:privacy.adoc[Privacy]
+** link:notes.adoc[Notes]
