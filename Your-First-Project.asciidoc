@@ -1,180 +1,183 @@
 = Your First Project
 :toc:
 :toclevels: 2
-:icons: font
 
-In this chapter, you will create your first EduPlay Studio project, import assets, design a simple scene, preview the result, and publish your project.
+Creating your first project is the quickest way to become familiar with the EduPlay Studio workflow.
+
+This chapter walks through the basic process of creating a project, choosing a game type, adding questions, configuring the project, and testing it.
 
 == Before You Begin
 
-Before creating your first project, ensure that:
+Make sure EduPlay Studio is installed and ready to use.
 
-* EduPlay Studio is installed correctly.
-* You have completed the link:First-Launch[First Launch] guide.
-* You have permission to save files in your chosen project location.
+If this is your first time opening the application, complete the first-run setup before continuing.
 
-TIP: It is recommended to create projects in a dedicated workspace rather than on your Desktop.
+== Create a New Project
 
-== Creating a New Project
+To create your first project:
 
-To create a new project:
-
-. Launch EduPlay Studio.
-. Select *File → New Project* or click *New Project* on the Welcome Screen.
+. Open EduPlay Studio.
+. Select `Create New`.
 . Enter a project name.
-. Choose a project location.
-. Select a project template or choose *Blank Project*.
-. Click *Create*.
+. Enter a project description.
+. Choose a game type.
+. Save the project.
 
-EduPlay Studio automatically creates the project structure and opens the project in the editor.
+The available game types are:
 
-== Understanding the Project Structure
+* Classic quiz
+* Millionaire-style quiz
+* Fishing-style quiz
 
-Every project contains a collection of files and folders used to organize resources.
+Choose the game type that best matches the learning experience you want to create.
 
-A typical project looks like this:
+== Add Questions
+
+After creating the project, the Editor becomes the main authoring environment.
+
+You can add questions directly from the Editor.
+
+The Editor allows you to:
+
+* Add questions.
+* Edit questions.
+* Remove questions.
+* Import questions from supported files.
+
+Supported question import formats include:
+
+* TXT
+* DOCX
+* DOC
+* PDF
+* XLSX
+
+Imported questions are filtered to match the current project type.
+
+== Configure the Game
+
+After adding questions, configure the game settings for your project.
+
+The Editor allows you to:
+
+* Choose the active game style.
+* Set the difficulty.
+* Configure time limits.
+* Configure game-specific options.
+
+Review these settings before testing the project.
+
+== Save Your Project
+
+Save your project regularly while working.
+
+The project uses a `.eduplay` project file to store project data.
+
+Use the Editor's `Save` action to save your latest changes.
+
+TIP: Keep regular backups of your complete project so your work can be restored if necessary.
+
+== Preview Your Project
+
+Once you have added questions and configured the game, use `Preview` from the Editor toolbar.
+
+Preview allows you to check how the current project behaves before exporting or publishing it.
+
+A quick preview mode is also available for checking individual questions.
+
+NOTE: If local preview support is unavailable, export the project as HTML and open the generated file in a browser.
+
+== Export Your Project
+
+When your project is ready, you can export it as HTML.
+
+Select:
 
 [source,text]
 ----
-My Project/
-├── Assets/
-├── Scenes/
-├── Builds/
-├── Project Settings/
-└── Project File
+Export HTML
 ----
 
-[cols="1,3",options="header"]
-|===
-|Item |Description
+The generated HTML file can be used for:
 
-|Assets
-|Stores images, audio, videos, fonts, and other resources.
+* Local playback.
+* Browser preview.
+* Offline sharing.
+* Importing into PowerPoint through the EduPlay PPT add-in.
 
-|Scenes
-|Contains all scenes used by the project.
+== Publish Your Project
 
-|Builds
-|Stores exported versions of the project.
+If you want to share your project through the web, use:
 
-|Project Settings
-|Contains project-specific configuration.
+[source,text]
+----
+Export Web
+----
 
-|Project File
-|The main file used to open the project.
-|===
+`Export Web` publishes the current project through Firebase and provides a shareable web link.
 
-== Creating Your First Scene
+IMPORTANT: `Quick Publish` on the Home screen performs an HTML export. For Firebase web publishing, open the project and use `Export Web` from the Editor toolbar.
 
-Scenes represent individual pages or activities within your project.
+== Open an Existing Project
 
-To create a scene:
+After saving a project, you can access it again through `Browse Projects`.
 
-. Open the *Project Explorer*.
-. Right-click the *Scenes* folder.
-. Select *New Scene*.
-. Enter a scene name.
-. Click *Create*.
+From the project browser, you can:
 
-The new scene will open automatically in the Scene Editor.
+* Open a project.
+* Rename a project.
+* Duplicate a project.
+* Delete a project.
 
-== Importing Assets
+Use `Play` to open the player screen and test an existing project.
 
-Most projects require images, audio, videos, or other resources.
+== Project Workflow
 
-To import assets:
+Your first project can be summarized as:
 
-. Open the *Asset Library*.
-. Click *Import*.
-. Select one or more files.
-. Click *Open*.
+[source,text]
+----
+Create New
+    │
+    ▼
+Project Name & Description
+    │
+    ▼
+Choose Game Type
+    │
+    ▼
+Save Project
+    │
+    ▼
+Add Questions
+    │
+    ▼
+Configure Game
+    │
+    ▼
+Preview
+    │
+    ├───────────────┐
+    ▼               ▼
+Export HTML     Export Web
+                    │
+                    ▼
+             Shareable Web Link
+----
 
-Imported assets become available throughout the project.
+== First Project Checklist
 
-Supported asset types include:
+Before considering your first project complete, check that:
 
-* Images
-* Audio
-* Video
-* Fonts
-* JSON
-* CSV
-
-TIP: Organize assets into folders to keep large projects easy to manage.
-
-== Designing Your Scene
-
-With your assets imported, you can begin designing the scene.
-
-Typical tasks include:
-
-* Adding images
-* Inserting text
-* Creating buttons
-* Moving and resizing objects
-* Aligning elements
-* Organizing layers
-
-Arrange your objects to create a clear and engaging learning experience.
-
-== Adding Interactivity
-
-EduPlay Studio uses behaviors and events to create interactive content.
-
-Examples include:
-
-* Clicking a button
-* Playing a sound
-* Displaying a message
-* Showing or hiding an object
-* Switching to another scene
-* Updating a score
-
-NOTE: More advanced interaction techniques are covered in the *Behaviors & Events* chapter.
-
-== Previewing Your Project
-
-Always preview your project before publishing.
-
-To preview:
-
-. Click *Preview* on the toolbar.
-. Test every interaction.
-. Verify images, audio, and animations.
-. Close the preview when finished.
-
-Repeat this process whenever significant changes are made.
-
-== Saving Your Project
-
-Save your work regularly.
-
-You can save by:
-
-* Selecting *File → Save*
-* Clicking the *Save* button on the toolbar
-* Pressing *Ctrl + S*
-
-If Auto Save is enabled, EduPlay Studio saves your changes automatically.
-
-WARNING: Unsaved changes may be lost if the application closes unexpectedly.
-
-== Publishing Your Project
-
-When your project is complete:
-
-. Click *Publish*.
-. Choose an export format.
-. Configure the publishing options.
-. Click *Build*.
-. Wait for the publishing process to finish.
-
-The exported project will be saved to the selected output directory.
-
-TIP: Test the published version before distributing it to students or colleagues.
+* A project name and description have been entered.
+* A game type has been selected.
+* Questions have been added.
+* Questions have been reviewed.
+* Game settings have been configured.
+* The project has been saved.
+* The project has been previewed.
+* The appropriate export or publishing option has been selected.
 
 == Next Step
 
-Congratulations! You have successfully created your first EduPlay Studio project.
-
-Continue with link:Workspace-Overview[Workspace Overview] to learn more about the editor, workspace, and essential tools available in EduPlay Studio.
+Now that you have created your first project, continue with link:Editor-Overview[Editor Overview] to learn more about the main authoring environment.
