@@ -1,106 +1,191 @@
 = Introduction
 :toc:
 :toclevels: 2
-:icons: font
 
-Learn what EduPlay Studio is, who it is designed for, and how it helps transform traditional lessons into engaging educational games.
+EduPlay Studio is a Windows desktop application for authoring interactive educational quiz and learning game projects.
+
+It is centered around project-based question editors, game configuration, preview, export, and optional web publishing.
 
 == What is EduPlay Studio?
 
-EduPlay Studio is a visual educational game creation platform that enables teachers, students, and content creators to build interactive learning experiences without programming.
+EduPlay Studio provides a visual environment for creating educational projects without requiring extensive programming knowledge.
 
-Using a modern drag-and-drop interface, users can design educational activities, quizzes, classroom games, and interactive presentations quickly and efficiently.
+The application is designed around a project-based workflow where you can create a learning project, add questions, configure the game, preview the result, and export or publish the finished project.
 
-Whether you are creating a simple vocabulary quiz or a complete educational game, EduPlay Studio provides all the tools needed in a single workspace.
+== Core Workflow
 
-== Why EduPlay Studio?
-
-Traditional presentation software often lacks interactivity, while professional game engines can be too complex for educational purposes.
-
-EduPlay Studio bridges this gap by combining simplicity with powerful game design tools specifically designed for education.
-
-The goal is to help educators focus on teaching instead of programming.
-
-== Who is it for?
-
-EduPlay Studio is suitable for:
-
-* Teachers creating classroom activities
-* Students developing learning projects
-* Schools and educational organizations
-* Course creators
-* Trainers and workshop instructors
-* Anyone interested in interactive educational content
-
-== Key Features
-
-* Visual drag-and-drop editor
-* Interactive educational game creation
-* Reusable project templates
-* Asset management system
-* Behaviors and event-based interactions
-* Live project preview
-* Multiple publishing options
-* Automatic update support
-
-== Typical Workflow
+The basic workflow is:
 
 [source,text]
 ----
 Create Project
       │
       ▼
-Import Assets
+Choose Game Type
       │
       ▼
-Design Scene
+Add Questions
       │
       ▼
-Add Behaviors
+Configure Game
       │
       ▼
 Preview
       │
       ▼
-Publish
+Export or Publish
 ----
 
-The workflow is designed to be simple and beginner-friendly while remaining flexible enough for more advanced projects.
+This workflow keeps project creation focused on the content and game experience rather than requiring complex development steps.
 
-== Documentation Structure
+== Main Capabilities
 
-The EduPlay Studio Wiki is organized into several sections:
+EduPlay Studio provides several core capabilities.
 
-[cols="1,3",options="header"]
-|===
-|Section |Description
+=== Project Management
 
-|Getting Started
-|Install EduPlay Studio and create your first project.
+Projects can be created and managed directly from the application.
 
-|User Guide
-|Learn how to use every major feature in the application.
+You can:
 
-|Reference
-|Detailed information about menus, settings, shortcuts, and file formats.
+* Create new projects.
+* Open existing projects.
+* Rename projects.
+* Duplicate projects.
+* Delete projects.
+* Configure project information.
 
-|Troubleshooting
-|Solutions to common problems and frequently encountered errors.
+Each project contains its own questions, game configuration, and related resources.
 
-|FAQ
-|Answers to common questions.
+=== Question Editing
 
-|Release Notes
-|Information about new features, improvements, and bug fixes.
+The Editor provides tools for creating and managing questions.
 
-|Support
-|Report issues, request features, or get additional help.
-|===
+You can:
 
-TIP: If you are new to EduPlay Studio, continue with link:Installation[Installation] after reading this introduction.
+* Add questions.
+* Edit questions.
+* Remove questions.
+* Import questions from supported files.
+* Configure question options.
 
-== Next Step
+Supported import formats include:
 
-You are now ready to install EduPlay Studio.
+* TXT
+* DOCX
+* DOC
+* PDF
+* XLSX
 
-Continue to link:Installation[Installation] to learn how to install the application and prepare your environment.
+Imported questions are filtered according to the current project type.
+
+=== Game Configuration
+
+Each project uses a selected game type.
+
+Available game types include:
+
+* Classic quiz
+* Millionaire-style quiz
+* Fishing-style quiz
+
+The Editor also provides options for configuring the active game style, difficulty, time limits, and other game-specific settings.
+
+=== Preview
+
+Projects can be tested before they are exported or published.
+
+The Editor provides a `Preview` option for viewing the current project.
+
+A quick preview mode is also available for checking individual questions.
+
+== Export and Publishing
+
+EduPlay Studio provides multiple ways to use completed projects.
+
+=== HTML Export
+
+`Export HTML` generates a self-contained HTML file.
+
+The generated file can be used for:
+
+* Local playback.
+* Browser preview.
+* Offline sharing.
+* PowerPoint import through the EduPlay PPT add-in.
+
+=== Web Publishing
+
+`Export Web` publishes the current project through Firebase and provides a shareable web link.
+
+The Home screen also provides `Quick Publish`, which performs an HTML export rather than Firebase web publishing.
+
+== AI Assistance
+
+EduPlay Studio supports Groq-compatible AI services for content assistance.
+
+AI configuration is available from:
+
+[source,text]
+----
+Settings → AI Server
+----
+
+The application provides an AI test option to verify server connectivity.
+
+== PowerPoint Integration
+
+EduPlay Studio provides optional PowerPoint integration through the EduPlay PPT add-in.
+
+An exported HTML project can be imported into PowerPoint using the add-in.
+
+The add-in can be installed or repaired from:
+
+[source,text]
+----
+Settings → Add-in
+----
+
+== Project Format
+
+EduPlay Studio projects use the `.eduplay` project format.
+
+The project file contains information such as:
+
+* Project metadata.
+* Questions.
+* Game configuration.
+* Media references.
+
+The complete project structure should be preserved when copying or backing up projects.
+
+WARNING: Do not move or copy only individual project components if the complete project structure is required.
+
+== Who Is EduPlay Studio For?
+
+EduPlay Studio is intended for users who want to create and deliver interactive educational content through quiz and learning game projects.
+
+Typical use cases include:
+
+* Classroom activities.
+* Student practice.
+* Interactive quizzes.
+* Educational presentations.
+* Web-based learning content.
+* PowerPoint-based lessons.
+
+== Getting Started
+
+If you are new to EduPlay Studio, the recommended path is:
+
+. Open EduPlay Studio.
+. Select `Create New`.
+. Enter a project name and description.
+. Choose a game type.
+. Save the project.
+. Add questions.
+. Configure the game.
+. Preview the project.
+. Export or publish the result.
+
+Continue with link:Getting-Started[Getting Started] to create your first project.
