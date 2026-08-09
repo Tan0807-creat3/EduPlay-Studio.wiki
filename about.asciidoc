@@ -1,0 +1,81 @@
+= About EduPlay Studio
+
+EduPlay Studio is a Windows desktop application for creating interactive educational quiz and learning game projects.
+
+It provides a project-based authoring environment where educators can create questions, configure game experiences, preview their projects, and export them for classroom use or sharing.
+
+== What is EduPlay Studio?
+
+EduPlay Studio brings the process of creating educational game content into a single workspace. Instead of preparing questions, configuring a game, and presenting the result through separate tools, educators can build and test their projects directly inside the application.
+
+Each project contains its own questions, game configuration, and optional media resources, with project data stored using the `.eduplay` format.
+
+== Create Interactive Learning Projects
+
+EduPlay Studio supports several game styles for different classroom experiences:
+
+* Classic Quiz
+* Millionaire-Style Quiz
+* Fishing-Style Quiz
+
+Questions can be created directly in the editor or imported from supported file formats such as TXT, DOCX, DOC, PDF, and XLSX.
+
+== Preview Before You Share
+
+Projects can be previewed directly from the editor. When local preview support is available, EduPlay Studio uses its local preview mode for a fast interactive experience.
+
+A quick preview mode is also available for checking individual questions.
+
+When local preview support is unavailable, projects can be exported as HTML and opened directly in a web browser.
+
+== Export and Publishing
+
+EduPlay Studio provides multiple ways to use completed projects.
+
+The *Export HTML* feature creates a self-contained HTML file that can be used for offline playback, browser preview, classroom presentation, or PowerPoint import through the EduPlay PowerPoint add-in.
+
+For web-based sharing, *Export Web* publishes the project through Firebase and provides a shareable link.
+
+EduPlay Studio also provides two export modes:
+
+* *Teaching* — designed for guided classroom delivery, feedback, retries, and explanations.
+* *Student* — designed for independent practice with one-attempt assessment behavior.
+
+== PowerPoint Integration
+
+EduPlay Studio includes optional PowerPoint add-in support on Windows.
+
+After installing the EduPlay add-in, an EduPlay button or tab becomes available in PowerPoint. Exported HTML projects can then be imported into slides, allowing interactive learning activities to be presented as part of a classroom lesson.
+
+== AI Assistance
+
+EduPlay Studio supports Groq-compatible AI services for content assistance.
+
+AI settings can be configured from:
+
+`Settings → AI Server`
+
+The application provides an AI connection test so users can verify that the configured AI server is reachable.
+
+== Designed for Learning
+
+EduPlay Studio is built around a simple workflow:
+
+. Create a learning project.
+. Add or import questions.
+. Configure the game experience.
+. Preview and test the project.
+. Export or publish the finished project.
+. Use it for classroom teaching or independent student practice.
+
+This workflow keeps authoring, testing, presentation, and sharing within the same project-based environment.
+
+== Project-Based by Design
+
+EduPlay Studio keeps project data together in a `.eduplay` project file. The project contains metadata, questions, game configuration, and media references.
+
+When copying or backing up a project, the complete project folder structure should be preserved.
+
+== Learn More
+
+Explore the EduPlay Studio Wiki to learn how to create projects, build interactive quizzes, configure game experiences, preview your work, export projects, integrate with PowerPoint, and configure AI services.
