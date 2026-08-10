@@ -1,0 +1,26 @@
+= Millionaire-Style Quiz
+
+Millionaire-Style Quiz is an interactive game type in EduPlay Studio inspired by the familiar millionaire-style quiz format.
+
+== Overview
+
+This game type provides a more game-oriented quiz experience while using the questions and content configured in the current project.
+
+== Configuration
+
+The available game settings can be adjusted from *Game Configuration*, including:
+
+- Difficulty
+- Time limits
+- Game-specific options
+
+== Using Millionaire-Style Quiz
+
+To create a Millionaire-Style Quiz:
+
+. Create a new project.
+. Select *Millionaire-Style Quiz* as the game type.
+. Add or import your questions.
+. Configure the available game settings.
+. Preview the project.
+. Export or publish it when it is ready.
