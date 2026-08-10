@@ -146,10 +146,10 @@ EduPlay Studio supports importing questions from several file formats:
 |Yes
 
 |PDF
-|Yes
+|No
 
 |XLSX
-|Yes
+|No
 |===
 
 Imported questions are filtered to match the current project type.
