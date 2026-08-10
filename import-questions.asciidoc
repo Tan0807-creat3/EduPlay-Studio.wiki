@@ -1,0 +1,34 @@
+= Import Questions
+
+Import Questions allows you to add multiple questions to an EduPlay Studio project from an external file.
+
+== Supported Formats
+
+EduPlay Studio supports importing questions from:
+
+- TXT
+- DOCX
+- DOC
+
+== Use the Required Format
+
+The imported file must follow the question format required by EduPlay Studio.
+
+To make preparation easier, you can download the official sample DOCX template from the Editor.
+
+Click the *? (Help)* button next to the settings area, then select *Download Sample DOCX*.
+
+Use this template as a reference when preparing your questions for import.
+
+== Import Questions
+
+Once your file is prepared:
+
+. Open the *Questions* section of the Editor.
+. Select the import option.
+. Choose your question file.
+. EduPlay Studio processes the file and adds the supported questions to the current project.
+
+Imported questions are automatically filtered according to the selected project type.
+
+For best results, make sure your file follows the provided sample format before importing.
