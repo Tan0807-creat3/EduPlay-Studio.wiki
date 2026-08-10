@@ -1,0 +1,30 @@
+= Classic Quiz
+
+Classic Quiz is a straightforward quiz game type in EduPlay Studio, designed for creating interactive question-and-answer activities.
+
+== Overview
+
+Classic Quiz focuses on a simple and familiar quiz experience, making it suitable for a wide range of educational activities.
+
+The game uses the questions configured in the current project and follows the project's configured settings.
+
+== Configuration
+
+The available game settings can be adjusted from *Game Configuration*, including options such as:
+
+- Difficulty
+- Time limits
+- Game-specific options
+
+== Using Classic Quiz
+
+To create a Classic Quiz:
+
+. Create a new project.
+. Select *Classic Quiz* as the game type.
+. Add or import your questions.
+. Configure the available game settings.
+. Preview the project.
+. Export or publish it when it is ready.
+
+For detailed information about creating and managing questions, see the corresponding sections in the sidebar.
