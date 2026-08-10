@@ -1,0 +1,19 @@
+= Quick Preview
+
+Quick Preview allows you to quickly check an individual question while working in the EduPlay Studio Editor.
+
+== Preview a Question
+
+Select a question in the Editor and use *Quick Preview* to open a quick preview of that question.
+
+This allows you to check the question without previewing the entire project.
+
+== When to Use Quick Preview
+
+Quick Preview is useful when you want to:
+
+- Check a question immediately after creating or editing it.
+- Verify the question content and answer options.
+- Quickly review individual questions while building a project.
+
+For a complete project preview, use *Preview* instead.
