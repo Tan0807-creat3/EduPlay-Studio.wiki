@@ -1,0 +1,26 @@
+= Fishing-Style Quiz
+
+Fishing-Style Quiz is an interactive game type in EduPlay Studio built around a fishing-style gameplay experience.
+
+== Overview
+
+This game type combines quiz questions with a fishing-themed interaction, providing a more playful way to present educational content.
+
+== Configuration
+
+The available game settings can be adjusted from *Game Configuration*, including:
+
+- Difficulty
+- Time limits
+- Game-specific options
+
+== Using Fishing-Style Quiz
+
+To create a Fishing-Style Quiz:
+
+. Create a new project.
+. Select *Fishing-Style Quiz* as the game type.
+. Add or import your questions.
+. Configure the available game settings.
+. Preview the project.
+. Export or publish it when it is ready.
