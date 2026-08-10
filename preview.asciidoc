@@ -1,0 +1,24 @@
+= Preview
+
+Preview allows you to test your EduPlay Studio project before exporting or publishing it.
+
+== Preview a Project
+
+Open the project in the Editor and select *Preview* to launch the current project.
+
+Preview lets you check the project as an interactive game and verify that the questions and configured game experience work as expected.
+
+== Quick Preview
+
+For a faster check, use *Quick Preview* to preview an individual question without launching the complete project.
+
+This is useful when you want to quickly verify question content while editing.
+
+== Before Exporting
+
+Preview your project before exporting or publishing it to catch problems with the questions, configuration, or overall game experience.
+
+For detailed information, see:
+
+- *Quick Preview*
+- *Browser Preview*
