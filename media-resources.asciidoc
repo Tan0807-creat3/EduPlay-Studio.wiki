@@ -1,0 +1,17 @@
+= Media Resources
+
+Media Resources allow you to use media files within your EduPlay Studio projects.
+
+Media can be referenced by a project and used as part of its interactive learning content.
+
+== Project Media
+
+Media references are stored as part of the project structure alongside the project's questions and game configuration.
+
+When moving or backing up a project, keep its complete folder structure so that referenced media remains available.
+
+== Using Media
+
+Add or manage media according to the options available in the Editor and the selected project configuration.
+
+For project-specific media handling, make sure referenced files remain in their expected locations.
