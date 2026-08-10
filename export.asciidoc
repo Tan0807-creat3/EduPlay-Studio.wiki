@@ -20,6 +20,6 @@ Choose the appropriate export option and mode based on how you plan to use the f
 
 For detailed instructions, see:
 
-- *Export HTML*
-- *Export Web*
-- *Export Modes*
+- *link:export-html[Export HTML]*
+- *link:export-web[Export Web]*
+- *link:export-modes[Export Modes]*
