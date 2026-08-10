@@ -20,5 +20,6 @@ Preview your project before exporting or publishing it to catch problems with th
 
 For detailed information, see:
 
-- *link:quick preview[Quick Preview]*
-- *link:browser preview[Browser Preview]*
+*link:quick-preview[Quick Preview]*
+
+*link:browser-preview[Browser Preview]*
