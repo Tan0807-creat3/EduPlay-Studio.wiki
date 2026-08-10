@@ -1,0 +1,27 @@
+= Game Types
+
+EduPlay Studio supports multiple game types for creating different interactive learning experiences.
+
+Each game type provides its own style of gameplay while using the same project-based workflow in EduPlay Studio.
+
+== Available Game Types
+
+EduPlay Studio currently provides three game types:
+
+- *Classic Quiz* — a straightforward quiz experience focused on answering questions.
+- *Millionaire-Style Quiz* — a quiz experience based on the familiar millionaire-style format.
+- *Fishing-Style Quiz* — an interactive quiz experience built around a fishing-style game.
+
+Select the game type that best fits the learning activity you want to create.
+
+== Choosing a Game Type
+
+The game type is selected when creating a project and determines the gameplay experience and available configuration options.
+
+Once a project has been created, its selected game type is used when adding, importing, and presenting questions.
+
+For detailed information about each game type, see:
+
+- *Classic Quiz*
+- *Millionaire-Style Quiz*
+- *Fishing-Style Quiz*
